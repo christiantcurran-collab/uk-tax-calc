@@ -1,0 +1,33 @@
+/* QuidWise blog articles share the typography and navigation of our pay guides. */
+.qw main.guide, .qw .guide + footer {width: min(760px, 90%)}
+.qw main.guide {padding-top: clamp(1.4rem, 4vw, 2.8rem)}
+.guide .byline {display:flex; align-items:baseline; flex-wrap:wrap; gap:.35rem 1rem; color:#4a645d; font-size:.91rem}
+.guide .byline a {text-decoration:none}
+.guide .byline a:hover {text-decoration:underline}
+.guide h1 {font-size:clamp(2rem, 4.6vw, 3.05rem); text-wrap:balance; margin-block:.42em .36em}
+.guide .lead {font-size:clamp(1.08rem, 2.6vw, 1.23rem); line-height:1.55}
+.guide .cover {display:block; width:100%; aspect-ratio: 2.6; object-fit:cover; border-radius:14px; margin:1.6rem auto 1.9rem}
+.guide .copy {font-size:1.075rem; line-height:1.72; color:#213f3a}
+.guide .copy p {margin:1em 0}
+.guide .copy h2 {font-size:clamp(1.38rem, 3.4vw, 1.75rem); margin:1.48em 0 .55em; color:#104d43; line-height:1.22; text-wrap:balance}
+.guide .copy a {font-weight:560}
+.guide .copy li {padding-left:.2em; margin:.65em 0}
+.guide .copy ul,.guide .copy ol {padding-left:1.35em}
+.guide .copy li::marker {font-weight:bold; color:#146657}
+.guide .tip {background:#e1f1e8; border-left:4px solid #176957; padding:1.25em; margin:1.45rem 0}
+.guide .table-wrap {overflow-x:auto; margin:1.6rem auto; background:white; border:1px solid #d5e4dd; border-radius:12px}
+.guide table {line-height:1.43; font-size:clamp(.88rem, 2.3vw, 1rem)}
+.guide caption {padding:1em; text-align:left; background:#104d43; color:white; font-weight:620}
+.guide th,.guide td,.guide th:first-child {padding:.86em; font-size:inherit; vertical-align:middle}
+.guide thead th {font-weight:650; background:#e4f1ea; color:#12483e}
+.guide tbody tr:last-child > * {border:0}
+.guide .related {margin:2.4rem 0 1rem}
+.guide .related a {font-size:1rem; padding:.85rem 0}
+.guide .all-guides {display:inline-block; margin-top:.8rem}
+@media (max-width:560px) {
+    .guide .cover {aspect-ratio:2.1; margin:1.2rem 0; border-radius:9px}
+    .guide .copy {font-size:1rem}
+    .guide .byline {font-size:.83rem; gap:.38rem .68rem}
+    .guide th,.guide td,.guide th:first-child {padding:.75em .45em}
+    .guide table {font-size:clamp(.78rem, 3.4vw, .93rem)}
+}
