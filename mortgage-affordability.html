@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
+    <meta charset="UTF-8">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-W8KXMNYDCS"></script>
     <script>
@@ -9,10 +10,8 @@
       gtag('js', new Date());
       gtag('config', 'G-W8KXMNYDCS');
     </script>
-<meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free UK Mortgage Affordability Calculator 2025. Find out how much you can borrow based on your income. See conservative (4x) and maximum (5.5x) estimates for your mortgage borrowing limit.">
-    <meta name="keywords" content="mortgage affordability calculator, how much can I borrow, mortgage affordability UK, income multiplier mortgage, mortgage lending calculator, mortgage borrowing limit, first time buyer mortgage">
+    <meta name="description" content="See mortgage amounts at 3.5 to 5.5 times your income. Add a second salary and a deposit to estimate property prices and loan-to-value ratios.">
     <meta name="author" content="QuidWise">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.quidwise.co.uk/mortgage-affordability.html">
@@ -20,8 +19,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.quidwise.co.uk/mortgage-affordability.html">
-    <meta property="og:title" content="UK Mortgage Affordability Calculator 2025 | How Much Can I Borrow?">
-    <meta property="og:description" content="Calculate your mortgage borrowing limit based on income. See 4x and 5.5x income multiples. Free UK mortgage affordability calculator.">
+    <meta property="og:title" content="Mortgage Affordability Calculator UK | Single or Joint | QuidWise">
+    <meta property="og:description" content="See mortgage amounts at 3.5 to 5.5 times your income. Add a second salary and a deposit to estimate property prices and loan-to-value ratios.">
     <meta property="og:image" content="https://www.quidwise.co.uk/logo.svg">
     <meta property="og:site_name" content="QuidWise">
     <meta property="og:locale" content="en_GB">
@@ -29,11 +28,11 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.quidwise.co.uk/mortgage-affordability.html">
-    <meta name="twitter:title" content="UK Mortgage Affordability Calculator 2025 | QuidWise">
-    <meta name="twitter:description" content="Find out how much you can borrow for a mortgage based on your income. Free UK calculator.">
+    <meta name="twitter:title" content="Mortgage Affordability Calculator UK | Single or Joint | QuidWise">
+    <meta name="twitter:description" content="See mortgage amounts at 3.5 to 5.5 times your income. Add a second salary and a deposit to estimate property prices and loan-to-value ratios.">
     <meta name="twitter:image" content="https://www.quidwise.co.uk/logo.svg">
     
-    <title>Mortgage Affordability Calculator 2025 | How Much Can I Borrow? | QuidWise</title>
+    <title>Mortgage Affordability Calculator UK | Single or Joint | QuidWise</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -50,69 +49,48 @@
         "price": "0",
         "priceCurrency": "GBP"
       },
-      "description": "Free UK Mortgage Affordability Calculator. Find out how much you can borrow based on your income. Get estimated borrowing limits from 4x to 5.5x your annual salary.",
+      "description": "See mortgage amounts at 3.5 to 5.5 times your income. Add a second salary and a deposit to estimate property prices and loan-to-value ratios.",
       "author": {
         "@type": "Organization",
         "name": "QuidWise",
         "url": "https://www.quidwise.co.uk"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.6",
-        "ratingCount": "620"
       }
     }
     </script>
-    
-    <!-- Structured Data - FAQ -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much can I borrow for a mortgage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "UK lenders typically allow you to borrow between 4 and 5.5 times your annual salary. The exact multiple depends on your credit score, existing debts, monthly expenses, and the lender's criteria. Use our calculator to estimate your borrowing range."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do mortgage lenders consider both incomes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, if you're buying with a partner or spouse, lenders will consider both incomes when calculating affordability. They typically apply the same income multiple (4-5.5x) to your combined annual salaries."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What affects my mortgage affordability?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mortgage affordability is affected by your annual income, existing debts (credit cards, loans, car finance), monthly outgoings, credit score, employment type, and the deposit amount. Lenders also stress-test your ability to afford higher interest rates."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I borrow more with a larger deposit?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A larger deposit reduces the loan-to-value (LTV) ratio, which can help you access better interest rates and may improve your chances of approval. However, it doesn't directly increase the income multiple lenders use for affordability."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I speak to a mortgage broker?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, a mortgage broker can provide more accurate borrowing limits based on your specific circumstances. They have access to the whole market and can find lenders that offer higher multiples or are more flexible with affordability criteria."
-          }
+    <style>
+        .afford { max-width: 1140px; margin: 0 auto; padding: clamp(1rem, 3vw, 2rem); }
+        .afford h1 { font-size: clamp(1.7rem, 4vw, 2.25rem); line-height: 1.15; color: var(--primary-dark); }
+        .afford h2 { font-size: 1.2rem; line-height: 1.35; color: var(--primary-dark); }
+        .afford p { margin-top: .5rem; color: #475651; }
+        .afford a { color: var(--primary-dark); text-underline-offset: .18em; }
+        .afford-layout { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 1.25rem; margin: 1.5rem 0; align-items: start; }
+        .afford-panel { min-width: 0; padding: clamp(1rem, 2.5vw, 1.6rem); border-radius: 8px; border: 1px solid var(--border-color); background: white; scroll-margin-top: 6rem; }
+        .afford label { display: block; margin-top: 1rem; font-size: .94rem; font-weight: bold; }
+        .afford label span { font-weight: normal; color: #475651; }
+        .afford input[type="number"] { margin-top: .25rem; padding: .65rem; min-height: 44px; font-size: 1rem; }
+        .afford .afford-note { font-size: .9rem; }
+        .afford .calculate-btn { display: block; text-align: center; text-decoration: none; color: white; margin-top: 1rem; padding: .75rem 1rem; }
+        .afford input:focus, .afford :focus-visible { outline: 3px solid var(--primary-color); outline-offset: 3px; }
+        .afford #incomeError { color: #a02324; font-weight: bold; }
+        .afford-scroll { overflow-x: auto; margin: 1rem 0; }
+        .afford table { width: 100%; border-collapse: collapse; font-size: .95rem; font-variant-numeric: tabular-nums; }
+        .afford th, .afford td { text-align: right; padding: .72rem .45rem; border-bottom: 1px solid #e0e7e5; }
+        .afford th:first-child { text-align: left; }
+        .afford th[scope="row"] { font-weight: normal; }
+        .afford thead { color: var(--primary-dark); background: #f2f6f5; }
+        .afford .reference { color: var(--primary-dark); background: #e4f5ec; font-weight: bold; }
+        .afford .reference th { font-weight: bold; }
+        .afford-guide { max-width: 78ch; }
+        .afford-guide h2 { margin-top: 1.3rem; }
+        @media (max-width: 880px) {
+            .afford-layout { grid-template-columns: minmax(0, 1fr); }
         }
-      ]
-    }
-    </script>
+        @media (max-width: 460px) {
+            .afford-panel { padding: .85rem; }
+            .afford table { font-size: .84rem; }
+            .afford th, .afford td { padding: .62rem .22rem; }
+        }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
@@ -129,7 +107,7 @@
             </a>
             
             <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <i class="fas fa-bars"></i>
+                <span></span><span></span><span></span>
             </button>
             
             <ul class="nav-menu">
@@ -145,7 +123,7 @@
                     <a href="#" class="nav-link">Mortgages & Property <i class="fas fa-chevron-down"></i></a>
                     <ul class="dropdown-menu">
                         <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
-                        <li><a href="mortgage-affordability.html">Mortgage Affordability</a></li>
+                        <li><a href="mortgage-affordability.html" aria-current="page">Mortgage Affordability</a></li>
                         <li><a href="stamp-duty-calculator.html">Stamp Duty Calculator</a></li>
                         <li><a href="find-mortgage-deals.html">Mortgage Rate Comparison</a></li>
                         <li><a href="mortgage-overpayment.html">Mortgage Overpayment Calculator</a></li>
@@ -162,240 +140,73 @@
         </div>
     </nav>
 
-    <div class="container">
-        <header>
-            <h1><i class="fas fa-home"></i> Mortgage Affordability Calculator</h1>
-            <p class="subtitle">Find out how much you could borrow based on your income</p>
-        </header>
-
-        <div class="calculator-card">
-            <form id="affordabilityForm">
-                <div class="form-section">
-                    <div class="section-header">
-                        <i class="fas fa-user section-icon"></i>
-                        <h2>Your Income</h2>
-                    </div>
-                    
-                    <div class="input-group">
-                        <label for="yourIncome"><i class="fas fa-pound-sign"></i> Your Annual Income (before tax)</label>
-                        <div class="input-with-symbol">
-                            <span class="currency-symbol">£</span>
-                            <input type="number" id="yourIncome" name="yourIncome" placeholder="e.g., 40000" min="0" step="1000" required>
-                        </div>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="partnerIncome"><i class="fas fa-user-friends"></i> Partner's Annual Income (optional)</label>
-                        <div class="input-with-symbol">
-                            <span class="currency-symbol">£</span>
-                            <input type="number" id="partnerIncome" name="partnerIncome" placeholder="e.g., 35000" min="0" step="1000" value="0">
-                        </div>
-                        <small style="color: var(--text-medium); display: block; margin-top: 0.25rem;">
-                            Leave as 0 if applying alone
-                        </small>
-                    </div>
-                </div>
-
-                <button type="submit" class="calculate-btn">
-                    <i class="fas fa-calculator"></i> Calculate Affordability
-                </button>
+    <main class="afford">
+        <h1>Mortgage affordability calculator</h1>
+        <p>Compare different loan sizes on one or two incomes. Add your deposit to see what each loan would mean for the purchase price.</p>
+        <div class="afford-layout">
+            <form class="afford-panel" id="affordabilityForm" autocomplete="off">
+                <h2>Income and deposit</h2>
+                <label for="yourIncome">Your annual income before tax (£)</label>
+                <input type="number" id="yourIncome" inputmode="decimal" placeholder="40000" min="0" step="0.01" required>
+                <label for="partnerIncome">Second annual income before tax (£) <span>Optional</span></label>
+                <input type="number" id="partnerIncome" inputmode="decimal" min="0" step="0.01">
+                <label for="deposit">Cash deposit (£) <span>Optional</span></label>
+                <input type="number" id="deposit" inputmode="decimal" min="0" step="0.01" aria-describedby="depositHint">
+                <p class="afford-note" id="depositHint">Leave out any money set aside for tax, legal fees and moving costs.</p>
+                <p id="incomeError" role="alert"></p>
+                <button type="submit" class="calculate-btn">Calculate mortgage amounts</button>
+                <noscript><p>Turn on JavaScript to calculate with your own figures.</p></noscript>
             </form>
 
-            <div id="results" class="results-section" style="display: none;">
-                <div class="results-header">
-                    <i class="fas fa-home"></i>
-                    <h2>Your Mortgage Affordability</h2>
-                </div>
-
-                <div class="info-box" style="margin-bottom: 2rem;">
-                    <i class="fas fa-info-circle"></i>
-                    <p>This is an estimate based on standard lending criteria. Most lenders offer between 4x and 5.5x your annual income.</p>
-                </div>
-
-                <div class="breakdown">
-                    <h3><i class="fas fa-calculator"></i> Income Summary</h3>
-                    
-                    <div class="breakdown-item">
-                        <span><i class="fas fa-user"></i> Your Annual Income</span>
-                        <span id="displayYourIncome">£0</span>
+            <section class="afford-panel" id="results" tabindex="-1" aria-labelledby="resultTitle">
+                <h2 id="resultTitle">Example for one buyer</h2>
+                <p id="resultBasis" aria-live="polite">£40,000 annual income and a £20,000 deposit.</p>
+                <div id="scenarioBreakdown">
+                    <div class="afford-scroll" role="region" aria-label="Mortgage examples" tabindex="0">
+                        <table aria-labelledby="resultTitle" aria-describedby="resultNote">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Income multiple</th>
+                                    <th scope="col">Loan</th>
+                                    <th scope="col" class="with-deposit">Home price</th>
+                                    <th scope="col" class="with-deposit">LTV</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr data-multiple="3.5"><th scope="row">3.5×</th><td>£140,000</td><td class="with-deposit">£160,000</td><td class="with-deposit">87.5%</td></tr>
+                                <tr data-multiple="4"><th scope="row">4×</th><td>£160,000</td><td class="with-deposit">£180,000</td><td class="with-deposit">88.9%</td></tr>
+                                <tr data-multiple="4.5" class="reference"><th scope="row">4.5×</th><td>£180,000</td><td class="with-deposit">£200,000</td><td class="with-deposit">90.0%</td></tr>
+                                <tr data-multiple="5.5"><th scope="row">5.5×</th><td>£220,000</td><td class="with-deposit">£240,000</td><td class="with-deposit">91.7%</td></tr>
+                            </tbody>
+                        </table>
                     </div>
-
-                    <div class="breakdown-item" id="partnerIncomeRow" style="display: none;">
-                        <span><i class="fas fa-user-friends"></i> Partner's Annual Income</span>
-                        <span id="displayPartnerIncome">£0</span>
-                    </div>
-
-                    <div class="breakdown-divider"></div>
-
-                    <div class="breakdown-item total">
-                        <span><i class="fas fa-coins"></i> Total Household Income</span>
-                        <span id="totalIncome">£0</span>
-                    </div>
+                    <p class="afford-note" id="resultNote">Loan-to-value (LTV) is the share of the price covered by the mortgage. Figures round to the nearest pound and 0.1%.</p>
+                    <p><strong>These are illustrations.</strong> Many borrowers qualify for less than 4.5 times their income. The 5.5× row shows a higher borrowing scenario only.</p>
+                    <a class="calculate-btn" href="find-mortgage-deals.html">Compare mortgage rates and fees</a>
+                    <p class="afford-note">Use a loan amount from the table to compare two quotes, or <a href="mortgage-calculator.html">estimate monthly repayments</a>.</p>
                 </div>
-
-                <div class="breakdown">
-                    <h3><i class="fas fa-home"></i> Estimated Borrowing Capacity</h3>
-                    
-                    <div class="breakdown-item">
-                        <span><i class="fas fa-arrow-down"></i> Conservative Estimate (4x income)</span>
-                        <span id="lowEstimate" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color);">£0</span>
-                    </div>
-
-                    <div class="breakdown-item">
-                        <span><i class="fas fa-arrow-up"></i> Higher Estimate (5.5x income)</span>
-                        <span id="highEstimate" style="font-size: 1.5rem; font-weight: bold; color: var(--success-color);">£0</span>
-                    </div>
-                </div>
-
-                <div class="info-box" style="margin-top: 2rem; background: var(--bg-light);">
-                    <i class="fas fa-lightbulb"></i>
-                    <p>
-                        <strong>Important:</strong> The actual amount you can borrow depends on many factors including:
-                    </p>
-                    <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
-                        <li>Your credit score and history</li>
-                        <li>Monthly outgoings and commitments</li>
-                        <li>Employment type and stability</li>
-                        <li>Deposit size</li>
-                        <li>Property type and location</li>
-                    </ul>
-                    <p style="margin-top: 1rem;">
-                        <strong>A mortgage broker can provide a more accurate borrowing limit based on your specific circumstances.</strong>
-                    </p>
-                </div>
-
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem;">
-                    <a href="mortgage-calculator.html" class="calculate-btn" style="text-align: center; text-decoration: none; background: var(--primary-light);">
-                        <i class="fas fa-calculator"></i> Calculate Monthly Payments
-                    </a>
-                    <a href="stamp-duty-calculator.html" class="calculate-btn" style="text-align: center; text-decoration: none; background: var(--primary-light);">
-                        <i class="fas fa-stamp"></i> Calculate Stamp Duty
-                    </a>
-                </div>
-            </div>
+            </section>
         </div>
 
-        <div class="calculator-card">
-            <div class="info-section">
-                <h2><i class="fas fa-question-circle"></i> How is Affordability Calculated?</h2>
-                <div class="tips-grid">
-                    <div class="tip-card">
-                        <i class="fas fa-calculator"></i>
-                        <h3>Income Multiple</h3>
-                        <p>Lenders typically offer between 4 and 5.5 times your annual gross income. Single applicants and couples are both assessed this way.</p>
-                    </div>
-                    <div class="tip-card">
-                        <i class="fas fa-chart-line"></i>
-                        <h3>Affordability Checks</h3>
-                        <p>Beyond income multiples, lenders conduct detailed affordability assessments including stress tests at higher interest rates.</p>
-                    </div>
-                    <div class="tip-card">
-                        <i class="fas fa-coins"></i>
-                        <h3>Other Income</h3>
-                        <p>Bonuses, commission, and overtime can sometimes be included, though lenders may only count a percentage of these.</p>
-                    </div>
-                    <div class="tip-card">
-                        <i class="fas fa-credit-card"></i>
-                        <h3>Existing Commitments</h3>
-                        <p>Credit card balances, loans, and other financial commitments will reduce the amount you can borrow.</p>
-                    </div>
-                </div>
-            </div>
+        <section class="afford-guide">
+            <h2>How much can I borrow for a mortgage?</h2>
+            <p>At 4.5 times a £40,000 salary, the loan would be £180,000. We highlight 4.5× because <a href="https://www.moneyhelper.org.uk/en/homes/buying-a-home/how-much-can-you-afford-to-borrow-for-a-mortgage">MoneyHelper’s guide to mortgage affordability</a> describes it as a common upper limit. A lender could offer you less or decline an application.</p>
+            <h2>What changes on a joint application?</h2>
+            <p>We add both annual incomes before multiplying. For example, £40,000 and £30,000 together give £315,000 at 4.5×. The calculator counts everything you enter. A lender may assess bonuses, commission or overtime differently.</p>
+            <h2>What does a larger deposit change?</h2>
+            <p>We add your deposit to each loan to show a home price. With the same loan, an extra £10,000 of deposit increases the example price by £10,000 and reduces the loan-to-value ratio. We do not check minimum deposit requirements or deduct purchase costs. You can <a href="stamp-duty-calculator.html">estimate stamp duty</a> separately.</p>
+            <h2>How do I check whether repayments fit my budget?</h2>
+            <p>Compare monthly repayments with your <a href="income-tax-calculator.html">take-home pay</a> after allowing for bills, debts and childcare. Consider what would happen if interest rates rose or one income fell. Lenders also look at your credit history and employment. This calculator does not perform those checks.</p>
+        </section>
+    </main>
+
+    <footer style="padding: 1rem 1.5rem 2rem">
+        <div class="footer-content">
+            <p class="disclaimer">This calculator provides estimates only and does not give financial advice. Your home may be repossessed if you do not keep up repayments on your mortgage.</p>
+            <p class="disclaimer">© QuidWise. All rights reserved.</p>
         </div>
-        <!-- Weekly Email Signup -->
-        <div class="calculator-card" style="margin-top: 2rem;">
-            <div class="info-box" style="background: linear-gradient(135deg, rgba(26, 107, 92, 0.1) 0%, rgba(42, 139, 124, 0.1) 100%); text-align: center;">
-                <div>
-                    <h3 style="margin: 0 0 0.5rem 0; color: var(--primary-color);">Stay Updated with Our Weekly Newsletter</h3>
-                    <p style="margin-bottom: 1rem;">Get the latest UK personal finance tips, calculator updates, and money-saving insights delivered to your inbox every week.</p>
-                    <button id="footerEmailSignupBtn" class="calculate-btn" style="cursor: pointer;">
-                        <i class="fas fa-envelope"></i> Sign Up for Free
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Related Calculators -->
-        <div class="calculator-card" style="margin-top: 2rem;">
-            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Related Calculators</h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
-                <a href="mortgage-calculator.html" style="text-decoration: none; padding: 1.5rem; background: var(--bg-light); border-radius: 8px; border-left: 4px solid var(--primary-color); transition: transform 0.2s;">
-                    <h3 style="color: var(--primary-color); margin: 0 0 0.5rem 0; font-size: 1.1rem;">Mortgage Calculator</h3>
-                    <p style="margin: 0; color: var(--text-medium); font-size: 0.9rem;">Calculate your monthly mortgage repayments</p>
-                </a>
-                <a href="income-tax-calculator.html" style="text-decoration: none; padding: 1.5rem; background: var(--bg-light); border-radius: 8px; border-left: 4px solid var(--primary-color); transition: transform 0.2s;">
-                    <h3 style="color: var(--primary-color); margin: 0 0 0.5rem 0; font-size: 1.1rem;">Income Tax Calculator</h3>
-                    <p style="margin: 0; color: var(--text-medium); font-size: 0.9rem;">Calculate your take-home pay</p>
-                </a>
-                <a href="stamp-duty-calculator.html" style="text-decoration: none; padding: 1.5rem; background: var(--bg-light); border-radius: 8px; border-left: 4px solid var(--primary-color); transition: transform 0.2s;">
-                    <h3 style="color: var(--primary-color); margin: 0 0 0.5rem 0; font-size: 1.1rem;">Stamp Duty Calculator</h3>
-                    <p style="margin: 0; color: var(--text-medium); font-size: 0.9rem;">Calculate stamp duty on your property purchase</p>
-                </a>
-            </div>
-        </div>
-
-        <!-- FAQ Section -->
-        <div class="calculator-card" style="margin-top: 2rem;">
-            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Frequently Asked Questions</h2>
-            
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">How much can I borrow for a mortgage?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">UK lenders typically allow you to borrow between 4 and 5.5 times your annual salary. The exact multiple depends on your credit score, existing debts, monthly expenses, and the lender's criteria. Use our calculator to estimate your borrowing range.</p>
-            </div>
-
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">Do mortgage lenders consider both incomes?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">Yes, if you're buying with a partner or spouse, lenders will consider both incomes when calculating affordability. They typically apply the same income multiple (4-5.5x) to your combined annual salaries.</p>
-            </div>
-
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">What affects my mortgage affordability?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">Mortgage affordability is affected by your annual income, existing debts (credit cards, loans, car finance), monthly outgoings, credit score, employment type, and the deposit amount. Lenders also stress-test your ability to afford higher interest rates.</p>
-            </div>
-
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">Can I borrow more with a larger deposit?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">A larger deposit reduces the loan-to-value (LTV) ratio, which can help you access better interest rates and may improve your chances of approval. However, it doesn't directly increase the income multiple lenders use for affordability.</p>
-            </div>
-
-            <div style="padding-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">Should I speak to a mortgage broker?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">Yes, a mortgage broker can provide more accurate borrowing limits based on your specific circumstances. They have access to the whole market and can find lenders that offer higher multiples or are more flexible with affordability criteria.</p>
-            </div>
-        </div>
-<footer>
-            <div class="footer-content">
-                <p class="disclaimer">
-                    <i class="fas fa-info-circle"></i>
-                    <strong>Disclaimer:</strong> This calculator provides estimates only. Actual borrowing capacity depends on individual circumstances, credit history, and lender criteria. Always seek professional mortgage advice.
-                </p>
-                <p style="margin-top: 1rem; font-size: 0.85rem; opacity: 0.7;">
-                    © 2024 QuidWise. All rights reserved..
-                </p>
-                <p style="font-size: 0.75rem; opacity: 0.6; line-height: 1.5; margin-top: 0.5rem;">
-                    We aim to provide calculators and guides, but can't guarantee perfection. Use this information at your own risk. This is not financial advice—always research for your specific circumstances. While we link to other sites, we're not responsible for their content. Product prices and terms can change after publication, so always verify directly with providers. We can't investigate every company's financial stability, and there's always a risk of business failure.
-                </p>
-            </div>
-        </footer>
-    </div>
-
+    </footer>
     <script src="navigation.js"></script>
-    <script src="mortgage-affordability.js"></script>
-    <script>
-        // Add event listener for footer email signup button
-        document.addEventListener('DOMContentLoaded', function() {
-            const footerSignupBtn = document.getElementById('footerEmailSignupBtn');
-            if (footerSignupBtn) {
-                footerSignupBtn.addEventListener('click', function() {
-                    // Trigger the same modal as the nav button
-                    document.getElementById('emailSignupBtn').click();
-                });
-            }
-        });
-    </script>
+    <script src="mortgage-affordability.js?v=20261229"></script>
 </body>
 </html>
-
-
-
-

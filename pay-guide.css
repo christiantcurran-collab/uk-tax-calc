@@ -1,0 +1,77 @@
+/* QuidWise pay tools. Shared by the home page and salary guides. */
+body.qw {background:#f6f8f5;color:#132f2c;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.qw .main-nav {border-bottom:1px solid #d6e3dd;box-shadow:none}
+.qw .nav-container {max-width:1148px}
+.qw .logo-text {letter-spacing:-.045em}
+.qw .nav-link {font-size:.91rem}
+.qw main,.qw footer {width:min(1080px,92%);margin:auto}
+.qw main {padding-top:clamp(24px,5vw,58px)}
+.qw main a,.qw footer a {color:#116555;text-underline-offset:.18em}
+.qw :focus-visible {outline:3px solid #e79934;outline-offset:3px}
+.qw h1,.qw h2,.qw h3 {line-height:1.13;letter-spacing:-.035em}
+.qw h1 {font-size:clamp(2rem,4.35vw,3.45rem);font-weight:680;margin:.4em 0 .32em}
+.qw h2 {font-size:clamp(1.28rem,2.8vw,1.65rem);margin-bottom:.7em}
+.qw .kicker {font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:740;color:#146657}
+.qw .lead {color:#435e58;font-size:1.04rem;max-width:74ch}
+.qw .hero,.qw .columns {display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(18px,4vw,60px);align-items:center}
+.qw .columns {align-items:start;gap:22px;margin-top:25px}
+.qw .panel,.qw .answer {background:white;padding:clamp(18px,3.1vw,34px);border:1px solid #dce5e0;border-radius:18px;min-width:0}
+.qw .answer {background:#104d43;color:white;border:none;font-variant-numeric:tabular-nums;padding:clamp(23px,3.5vw,38px)}
+.qw .answer .kicker {color:#bbf4d6}
+.qw .figure {display:block;font-size:clamp(2.6rem,5.3vw,4.35rem);letter-spacing:-.065em;line-height:1.12;font-weight:650;margin:.1em 0;overflow-wrap:anywhere}
+.qw .answer .note {color:#d2e7de;margin-top:.42em}
+.qw .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.qw .split {border-top:1px solid #ffffff48;padding-top:18px}
+.qw .split b {display:block;font-size:clamp(1.15rem,2.1vw,1.42rem);letter-spacing:-.035em;overflow-wrap:anywhere}
+.qw .split span {font-size:.87rem;color:#d2e7de}
+.qw .note,.qw footer {font-size:.9rem;line-height:1.58;color:#49605b}
+.qw .note {margin-top:14px}
+.qw footer {border-top:1px solid #d5e0db;margin-top:38px;padding:22px 0 38px}
+.qw label {font-size:.94rem;color:#193b33;font-weight:600}
+.qw .cash {display:flex;align-items:center;gap:6px;border-radius:9px;background:white;border:1px solid #9aafa9;padding:0 12px;margin-top:6px}
+.qw .cash:focus-within {outline:2px solid #126b58}
+.qw .cash input {width:100%;min-width:0;border:none;font:inherit;font-size:1.12rem;background:transparent;box-shadow:none;outline:none;color:#163c32;padding:12px 0}
+.qw .action {background:#176957;color:white;font:inherit;font-size:.98rem;font-weight:640;display:inline-flex;justify-content:center;align-items:center;gap:12px;padding:13px 19px;border-radius:9px;border:0;margin-top:16px;text-decoration:none;cursor:pointer}
+.qw .action:hover {background:#0c493f}
+.qw .action::after,.qw .rowlink::after {content:"→";font-size:1.12rem;line-height:1}
+.qw .action:disabled {cursor:default;opacity:.55}
+.qw .tools {margin-top:clamp(28px,5vw,56px)}
+.qw .directory {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.qw .directory h3 {font-size:1.22rem;margin-bottom:12px}
+.qw .directory i {color:#19715f;margin-right:7px;font-size:1rem}
+.qw .directory .panel {padding:clamp(16px,2.2vw,24px)}
+.qw .rowlink {display:flex;align-items:center;justify-content:space-between;font-size:.94rem;text-decoration:none;border-top:1px solid #e4ebe6;min-height:49px;padding:10px 0;gap:.55em;font-weight:540}
+.qw .rowlink:hover,.qw .near a:hover {text-decoration:underline}
+.qw .strip {display:flex;height:12px;border-radius:7px;overflow:hidden;margin:22px 0 12px}
+.qw .net {background:#9ae4bb}.qw .it {background:#f9c675}.qw .ni {background:#9fc5ff}
+.qw .key {display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.86rem}
+.qw .key i {display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.qw .paytop {margin:26px 0 0;display:grid;grid-template-columns:1fr 1.22fr;gap:22px}
+.qw table {border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;font-size:clamp(.87rem,1.42vw,1rem)}
+.qw th,.qw td {padding:.77rem 0 .77rem .42rem;border-bottom:1px solid #dfe9e3}
+.qw th:first-child {text-align:left;padding-left:0}
+.qw th {font-size:.88rem;font-weight:550}
+.qw tfoot * {border-bottom:0;font-weight:700;color:#104d43}
+.qw .near {display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.qw .near a {text-decoration:none;border:1px solid #cae0d4;background:#f5fbf7;padding:10px 14px;border-radius:8px;font-size:.92rem}
+.qw .story {margin-top:24px}
+.qw .story p {margin:12px 0;max-width:80ch}
+.qw .error {color:#9a2b17;font-size:.95rem}
+@media(max-width:870px) {
+ .qw .hero,.qw .paytop,.qw .columns {grid-template-columns:1fr;gap:16px}
+ .qw .directory {grid-template-columns:1fr}
+ .qw main,.qw footer {max-width:620px}
+ .qw .hero .answer {order:1}
+ .qw .paytop {margin-top:18px}
+}
+@media(max-width:480px) {
+ .qw .pair {gap:10px}
+ .qw .cash {padding:0 8px}
+ .qw .action {width:100%}
+ .qw .lead {font-size:.96rem}
+ .qw .paytable {padding:15px 12px}
+ .qw .paytable th,.qw .paytable td {font-size:clamp(.71rem,3.15vw,.87rem);padding-left:3px}
+ .qw .paytable tr th:first-child {max-width:7.3em}
+ .qw .key {font-size:.75rem;gap:6px 10px}
+ .qw .figure {font-size:clamp(2.1rem,10.5vw,2.8rem)}
+}

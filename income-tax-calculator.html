@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-W8KXMNYDCS"></script>
     <script>
@@ -9,10 +10,8 @@
       gtag('js', new Date());
       gtag('config', 'G-W8KXMNYDCS');
     </script>
-<meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Free UK Income Tax Calculator for 2024/25 & 2025/26. Calculate your take-home pay after income tax, National Insurance, pension contributions, and student loan deductions. Accurate HMRC rates.">
-    <meta name="keywords" content="UK tax calculator, income tax calculator, take home pay calculator, net salary calculator, HMRC tax calculator, National Insurance calculator, pension calculator, student loan repayment, salary calculator UK 2025, tax bands UK, childcare vouchers">
+    <meta name="description" content="Estimate monthly, weekly and annual take-home pay after UK tax and National Insurance. Adjust for Scottish rates, bonuses, salary sacrifice and student loans.">
     <meta name="author" content="QuidWise">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.quidwise.co.uk/income-tax-calculator.html">
@@ -20,8 +19,8 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.quidwise.co.uk/income-tax-calculator.html">
-    <meta property="og:title" content="UK Income Tax Calculator 2024/25 & 2025/26 | Free Take-Home Pay Calculator">
-    <meta property="og:description" content="Calculate your UK take-home pay with our free income tax calculator. Includes income tax, National Insurance, pension contributions, and student loan deductions. Updated for 2025/26 tax year.">
+    <meta property="og:title" content="UK Income Tax Calculator 2026/27 | Take-home pay | QuidWise">
+    <meta property="og:description" content="Estimate monthly, weekly and annual take-home pay after UK tax and National Insurance. Adjust for Scottish rates, bonuses, salary sacrifice and student loans.">
     <meta property="og:image" content="https://www.quidwise.co.uk/logo.svg">
     <meta property="og:site_name" content="QuidWise">
     <meta property="og:locale" content="en_GB">
@@ -29,11 +28,11 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.quidwise.co.uk/income-tax-calculator.html">
-    <meta name="twitter:title" content="UK Income Tax Calculator 2024/25 & 2025/26 | QuidWise">
-    <meta name="twitter:description" content="Calculate your UK take-home pay with our free income tax calculator. Includes tax, NI, pension, and student loan deductions.">
+    <meta name="twitter:title" content="UK Income Tax Calculator 2026/27 | Take-home pay | QuidWise">
+    <meta name="twitter:description" content="Estimate monthly, weekly and annual take-home pay after UK tax and National Insurance. Adjust for Scottish rates, bonuses, salary sacrifice and student loans.">
     <meta name="twitter:image" content="https://www.quidwise.co.uk/logo.svg">
     
-    <title>UK Income Tax Calculator 2024/25 & 2025/26 | Free Take-Home Pay Calculator | QuidWise</title>
+    <title>UK Income Tax Calculator 2026/27 | Take-home pay | QuidWise</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -50,69 +49,64 @@
         "price": "0",
         "priceCurrency": "GBP"
       },
-      "description": "Free UK Income Tax Calculator for 2024/25 & 2025/26. Calculate your take-home pay after income tax, National Insurance, pension contributions, and student loan deductions.",
+      "description": "Estimate monthly, weekly and annual take-home pay after UK tax and National Insurance. Adjust for Scottish rates, bonuses, salary sacrifice and student loans.",
       "author": {
         "@type": "Organization",
         "name": "QuidWise",
         "url": "https://www.quidwise.co.uk"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "ratingCount": "1250"
       }
     }
     </script>
-    
-    <!-- Structured Data - FAQ -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the UK personal allowance for 2024/25?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The personal allowance for the 2024/25 tax year is £12,570. This is the amount you can earn tax-free before income tax is charged. This allowance is gradually reduced for those earning over £100,000."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is National Insurance calculated?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "National Insurance is charged at 8% on earnings between £12,570 and £50,270, and 2% on earnings above £50,270. The calculator automatically applies these rates based on your salary."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do pension contributions reduce my tax?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, pension contributions are deducted from your gross salary before tax is calculated, effectively reducing your taxable income. This means you save income tax and National Insurance on your pension contributions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the UK income tax bands for 2024/25?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The tax bands are: 0% up to £12,570 (personal allowance), 20% from £12,571 to £50,270 (basic rate), 40% from £50,271 to £125,140 (higher rate), and 45% above £125,140 (additional rate)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How accurate is this take-home pay calculator?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The calculator uses official HMRC tax rates and National Insurance rates for 2024/25 and 2025/26. Results are estimates and actual take-home pay may vary slightly based on your specific tax code and circumstances."
-          }
+    <style>
+        header .subtitle { margin: 0; }
+        #salaryForm { scroll-margin-top: 6rem; }
+        #salaryForm .form-section { margin: 0; padding: 0; border: none; }
+        #salaryForm .input-group label { font-size: 1.05rem; }
+        #salaryForm input[type="number"], #salaryForm select { min-width: 0; font-size: 1rem; min-height: 42px; }
+        #salaryForm #salary { font-size: 1.25rem; font-weight: 600; }
+        #salaryForm .input-with-symbol:has(.currency-symbol) input { padding-left: 2rem; padding-right: .5rem; }
+        #salaryForm .input-with-symbol.mini { width: 7.5rem; height: auto; }
+        #salaryForm .input-with-symbol.mini .currency-symbol { left: .3rem; }
+        #salaryForm .inline-option { flex-wrap: wrap; }
+        #salaryForm .setting-item, #salaryForm .option-item { min-width: 0; }
+        #salaryForm .toggle-between { min-height: 42px; }
+        #salaryForm .toggle-switch:focus-within, #salaryForm :is(input[type=number], select):focus-visible { outline: 2px solid var(--primary-dark); outline-offset: 2px; }
+        #salaryForm .toggle-switch { flex-shrink: 0; }
+        #salaryForm summary { cursor: pointer; color: var(--primary-dark); font-weight: bold; padding: .35rem 0; }
+        #salaryForm details { margin-bottom: 1rem; }
+        #salaryForm details[open] summary { margin-bottom: .5rem; }
+        #salaryError:not(:empty) { color: #a02324; margin: .6rem 0; }
+        .pay-note { font-size: .92rem; color: #4d5962; margin: .65rem 0; }
+        .pay-guide h2 { color: var(--primary-color); font-size: 1.3rem; }
+        .pay-guide h3 { font-size: 1.05rem; margin: 1.2rem 0 .35rem; }
+        .pay-guide a, #results a:not(.calculate-btn), .salary-net { color: var(--primary-dark); }
+        #results { scroll-margin-top: 5.5rem; padding-top: 1rem; margin-top: 1.2rem; }
+        #results .results-header { text-align: left; padding: 0; background: none; margin-bottom: .65rem; }
+        #results .summary-card { background: var(--primary-color); padding: 1rem; margin-bottom: 1rem; }
+        #results .net-amount { font-size: clamp(1.8rem, 6vw, 2.5rem); overflow-wrap: anywhere; }
+        #results .breakdown-table { font-variant-numeric: tabular-nums; }
+        #results .breakdown-table .total-row { background: #eaf5f2; }
+        #results .breakdown-table td:not(:first-child) { white-space: nowrap; }
+        #results .calculate-btn { text-align: center; text-decoration: none; display: block; }
+        #results .pay-links { display: grid; gap: .6rem; grid-template-columns: 1fr 1fr; margin-top: 1rem; }
+        #results .pay-links a { padding: .75rem; background: #ecf6f4; border-radius: 5px; text-align: center; font-weight: bold; }
+        .salary-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .popular-salaries { margin: 2rem 0 0; padding: 1.25rem; }
+        .popular-salaries .salary-note { margin-bottom: 0; }
+        @media (max-width: 768px) {
+            .container { padding: 0; }
+            #salaryForm .settings-row { grid-template-columns: 1fr 1fr; }
+            #salaryForm .setting-item:first-child { grid-column: 1 / -1; }
+            .popular-salaries { padding: 1rem .6rem; }
+            .salary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+            .salary-link { padding: .75rem .15rem; }
+            .salary-net { font-size: .85rem; }
+            #results .breakdown-table :is(th, td) { padding: .55rem .25rem; font-size: .83rem; }
+            #results .pay-links { grid-template-columns: 1fr; }
+            #results #affordabilityLow, #results #affordabilityHigh { font-size: 1.12rem !important; overflow-wrap: anywhere; }
+            .calculator-card { padding: 1rem; }
         }
-      ]
-    }
-    </script>
+    </style>
 </head>
 <body>
     <!-- Navigation -->
@@ -170,22 +164,17 @@
     <div class="container">
 
         <header>
-            <h1><i class="fas fa-calculator"></i> Income Tax Calculator</h1>
-            <p class="subtitle">Calculate your UK take-home pay</p>
+            <h1><i class="fas fa-calculator"></i> Income Tax Calculator 2026/27</h1>
+            <p class="subtitle">Estimate your take-home pay after tax and National Insurance.</p>
         </header>
 
         <div class="calculator-card">
-            <form id="salaryForm">
+            <form id="salaryForm" autocomplete="off">
                 <!-- Salary Input Section -->
                 <div class="form-section">
-                    <div class="section-header">
-                        <i class="fas fa-pound-sign section-icon"></i>
-                        <h2>Your Salary</h2>
-                    </div>
-                    
                     <div class="input-group">
                         <label for="salary">
-                            <i class="fas fa-money-bill-wave"></i> Annual Gross Salary (Pre-Tax)
+                            <i class="fas fa-money-bill-wave"></i> Annual salary before tax
                         </label>
                         <div class="input-with-symbol">
                             <span class="currency-symbol">£</span>
@@ -194,7 +183,7 @@
                                 id="salary" 
                                 name="salary" 
                                 placeholder="Enter annual amount"
-                                min="0"
+                                min="0.01"
                                 step="0.01"
                                 required
                             >
@@ -204,13 +193,13 @@
                     <!-- Settings Row: Scotland, Tax Year, Age Group -->
                     <div class="settings-row">
                         <div class="setting-item location-toggle">
-                            <label class="option-label">
-                                <i class="fas fa-map-marker-alt"></i> Location
+                            <label class="option-label" for="isScotland">
+                                <i class="fas fa-map-marker-alt"></i> Tax region
                             </label>
                             <div class="toggle-between">
-                                <span class="toggle-option" id="englandLabel">England</span>
+                                <span class="toggle-option" id="englandLabel">Rest of UK</span>
                                 <label class="toggle-switch">
-                                    <input type="checkbox" id="isScotland" name="isScotland">
+                                    <input type="checkbox" id="isScotland" name="isScotland" aria-label="Use Scottish income tax rates">
                                     <span class="toggle-slider"></span>
                                 </label>
                                 <span class="toggle-option" id="scotlandLabel">Scotland</span>
@@ -219,38 +208,29 @@
 
                         <div class="setting-item">
                             <label for="taxYear" class="option-label">
-                                <i class="fas fa-calendar-alt"></i> Tax Year
+                                <i class="fas fa-calendar-alt"></i> Tax year
                             </label>
                             <select id="taxYear" name="taxYear" class="select-input compact">
                                 <option value="2024/25">2024/25</option>
-                                <option value="2025/26" selected>2025/26</option>
+                                <option value="2025/26">2025/26</option>
+                                <option value="2026/27" selected>2026/27</option>
                             </select>
                         </div>
 
                         <div class="setting-item">
                             <label for="ageGroup" class="option-label">
-                                <i class="fas fa-user"></i> Age
+                                <i class="fas fa-user"></i> State Pension age
                             </label>
                             <select id="ageGroup" name="ageGroup" class="select-input compact">
-                                <option value="under66" selected>Under 66</option>
-                                <option value="66-74">66-74</option>
-                                <option value="over74">Over 74</option>
+                                <option value="below" selected>Below</option>
+                                <option value="reached">Reached</option>
                             </select>
                         </div>
                     </div>
 
-                    <button type="submit" class="calculate-btn">
-                        <i class="fas fa-calculator"></i> Calculate Take-Home Pay
-                    </button>
                 </div>
-
-                <!-- Additional Options Section - Compact Grid -->
-                <div class="form-section">
-                    <div class="section-header">
-                        <i class="fas fa-sliders-h section-icon"></i>
-                        <h2>Additional Options</h2>
-                    </div>
-                    
+                <details id="extraOptions">
+                    <summary>Bonus, student loan, pension and childcare vouchers</summary>
                     <div class="options-grid">
                         <!-- Bonus -->
                         <div class="option-item">
@@ -289,11 +269,11 @@
                         <!-- Pension Toggle -->
                         <div class="option-item">
                             <label class="option-label">
-                                <i class="fas fa-piggy-bank"></i> Pension
+                                <i class="fas fa-piggy-bank"></i> Salary sacrifice pension
                             </label>
                             <div class="toggle-row">
                                 <label class="toggle-switch">
-                                    <input type="checkbox" id="hasPension" name="hasPension">
+                                    <input type="checkbox" id="hasPension" name="hasPension" aria-label="Include salary sacrifice pension">
                                     <span class="toggle-slider"></span>
                                 </label>
                                 <span class="toggle-label-text" id="pensionToggleText">No</span>
@@ -307,7 +287,7 @@
                             </label>
                             <div class="toggle-row">
                                 <label class="toggle-switch">
-                                    <input type="checkbox" id="hasChildcareVouchers" name="hasChildcareVouchers">
+                                    <input type="checkbox" id="hasChildcareVouchers" name="hasChildcareVouchers" aria-label="Include childcare vouchers">
                                     <span class="toggle-slider"></span>
                                 </label>
                                 <span class="toggle-label-text" id="childcareToggleText">No</span>
@@ -322,13 +302,13 @@
                                 <div class="inline-option">
                                     <label class="radio-inline">
                                         <input type="radio" name="pensionType" value="percentage" checked>
-                                        <span>% of salary</span>
+                                        <span>% of salary and bonus</span>
                                     </label>
                                     <div class="input-with-symbol mini">
                                         <input 
                                             type="number" 
                                             id="pensionPercentage" 
-                                            name="pensionPercentage" 
+                                            name="pensionPercentage" aria-label="Pension percentage" required 
                                             placeholder="5"
                                             min="0"
                                             max="100"
@@ -348,7 +328,7 @@
                                         <input 
                                             type="number" 
                                             id="pensionAmount" 
-                                            name="pensionAmount" 
+                                            name="pensionAmount" aria-label="Monthly pension amount in pounds" required 
                                             placeholder="200"
                                             min="0"
                                             step="0.01"
@@ -364,21 +344,21 @@
                     <div id="childcareVouchersInputs" class="expandable-options" style="display: none;">
                         <div class="expandable-content">
                             <div class="inline-input-row">
-                                <label>Monthly amount:</label>
+                                <label for="childcareVouchersAmount">Monthly exempt amount</label>
                                 <div class="input-with-symbol mini">
                                     <span class="currency-symbol">£</span>
                                     <input 
                                         type="number" 
                                         id="childcareVouchersAmount" 
-                                        name="childcareVouchersAmount" 
-                                        placeholder="243"
+                                        name="childcareVouchersAmount" required 
+                                        placeholder="0"
                                         min="0"
                                         max="243"
                                         step="0.01"
-                                        value="243"
+                                        value="0"
                                     >
                                 </div>
-                                <span class="help-inline">Max £243/month</span>
+                                <span class="help-inline">Existing schemes only. Enter the tax-free amount your employer confirms.</span>
                             </div>
                         </div>
                     </div>
@@ -390,55 +370,17 @@
                             <p id="studentLoanText"></p>
                         </div>
                     </div>
-                </div>
+                </details>
+                <p id="salaryError" role="alert"></p>
+                <button type="submit" class="calculate-btn">Calculate take-home pay</button>
             </form>
 
-            <!-- Popular Salary Calculators -->
-            <div class="popular-salaries">
-                <h3><i class="fas fa-fire"></i> Quick Calculate Popular Salaries</h3>
-                <p>Click any salary below to instantly see the take-home pay breakdown:</p>
-                <div class="salary-grid">
-                    <a href="income-tax-calculator/25000.html" class="salary-link">
-                        <span class="salary-amount">£25,000</span>
-                        <span class="salary-net">£1,793/month</span>
-                    </a>
-                    <a href="income-tax-calculator/30000.html" class="salary-link">
-                        <span class="salary-amount">£30,000</span>
-                        <span class="salary-net">£2,093/month</span>
-                    </a>
-                    <a href="income-tax-calculator/35000.html" class="salary-link">
-                        <span class="salary-amount">£35,000</span>
-                        <span class="salary-net">£2,393/month</span>
-                    </a>
-                    <a href="income-tax-calculator/40000.html" class="salary-link">
-                        <span class="salary-amount">£40,000</span>
-                        <span class="salary-net">£2,693/month</span>
-                    </a>
-                    <a href="income-tax-calculator/45000.html" class="salary-link">
-                        <span class="salary-amount">£45,000</span>
-                        <span class="salary-net">£2,993/month</span>
-                    </a>
-                    <a href="income-tax-calculator/50000.html" class="salary-link">
-                        <span class="salary-amount">£50,000</span>
-                        <span class="salary-net">£3,293/month</span>
-                    </a>
-                    <a href="income-tax-calculator/55000.html" class="salary-link">
-                        <span class="salary-amount">£55,000</span>
-                        <span class="salary-net">£3,538/month</span>
-                    </a>
-                    <a href="income-tax-calculator/60000.html" class="salary-link">
-                        <span class="salary-amount">£60,000</span>
-                        <span class="salary-net">£3,780/month</span>
-                    </a>
-                </div>
-                <p class="salary-note"><small>Monthly take-home pay for England 2025/26 tax year, no pension contributions or student loans</small></p>
-            </div>
-
             <!-- Results Section -->
-            <div id="results" class="results-section" style="display: none;">
+            <div id="results" tabindex="-1" aria-labelledby="resultTitle" class="results-section" style="display: none;">
                 <div class="results-header">
                     <i class="fas fa-chart-line"></i>
-                    <h2>Your Take-Home Pay</h2>
+                    <h2 id="resultTitle">Your estimated take-home pay</h2>
+                    <p class="pay-note" id="resultBasis"></p>
                 </div>
                 
                 <div class="summary-card">
@@ -446,7 +388,7 @@
                         <div class="net-icon">
                             <i class="fas fa-wallet"></i>
                         </div>
-                        <span class="net-label">Net Pay</span>
+                        <span class="net-label">Average take-home pay</span>
                         <span class="net-amount" id="netPayAmount">£0</span>
                         <span class="net-period" id="netPayPeriod">per year</span>
                     </div>
@@ -454,8 +396,8 @@
 
                 <!-- Detailed Table Breakdown -->
                 <div class="table-breakdown">
-                    <h3><i class="fas fa-table"></i> Annual / Monthly / Weekly Breakdown</h3>
-                    <div class="table-responsive">
+                    <h3><i class="fas fa-table"></i> Where your pay goes</h3>
+                    <div class="table-responsive" role="region" aria-label="Pay breakdown" tabindex="0">
                         <table class="breakdown-table">
                             <thead>
                                 <tr>
@@ -473,7 +415,7 @@
                                     <td id="tableGrossWeekly">£0</td>
                                 </tr>
                                 <tr id="tablePensionRow" style="display: none;">
-                                    <td><i class="fas fa-piggy-bank"></i> Pension Contribution</td>
+                                    <td><i class="fas fa-piggy-bank"></i> Salary sacrifice pension Contribution</td>
                                     <td id="tablePensionAnnual" class="negative">-£0</td>
                                     <td id="tablePensionMonthly" class="negative">-£0</td>
                                     <td id="tablePensionWeekly" class="negative">-£0</td>
@@ -519,120 +461,105 @@
                     </div>
                 </div>
 
+                <p class="pay-note">Weekly and monthly amounts are annual averages, rounded to the nearest pound. <a href="#salaryForm">Change your figures</a> or <a href="#payAssumptions">check the assumptions</a>.</p>
+
                 <!-- Mortgage Affordability Quick View -->
                 <div class="info-box" id="mortgageAffordability" style="display: none; margin-top: 2rem; background: linear-gradient(135deg, rgba(26, 107, 92, 0.1) 0%, rgba(42, 139, 124, 0.1) 100%);">
                     <div>
-                        <h3 style="margin: 0 0 0.5rem 0; color: var(--primary-color);">Your Estimated Mortgage Affordability</h3>
-                        <p style="margin-bottom: 0.75rem;">Based on your annual income of <strong id="affordabilityIncome">£0</strong>, you could potentially borrow:</p>
+                        <h3 style="margin: 0 0 0.5rem 0; color: var(--primary-color);">How does that compare with a mortgage?</h3>
+                        <p style="margin-bottom: 0.75rem;">These examples multiply your gross income of <strong id="affordabilityIncome">£0</strong> by two different figures. Lenders also assess your spending, commitments and how much of any bonus to count.</p>
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0;">
                             <div style="background: white; padding: 1rem; border-radius: 8px; text-align: center;">
-                                <div style="font-size: 0.85rem; color: var(--text-medium); margin-bottom: 0.25rem;">Conservative (4x)</div>
+                                <div style="font-size: 0.85rem; color: var(--text-medium); margin-bottom: 0.25rem;">4× income</div>
                                 <div id="affordabilityLow" style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color);">£0</div>
                             </div>
                             <div style="background: white; padding: 1rem; border-radius: 8px; text-align: center;">
-                                <div style="font-size: 0.85rem; color: var(--text-medium); margin-bottom: 0.25rem;">Maximum (5.5x)</div>
+                                <div style="font-size: 0.85rem; color: var(--text-medium); margin-bottom: 0.25rem;">5.5× income</div>
                                 <div id="affordabilityHigh" style="font-size: 1.5rem; font-weight: bold; color: var(--success-color);">£0</div>
                             </div>
                         </div>
-                        <a href="#" id="mortgageAffordabilityLink" class="calculate-btn" style="display: inline-block; text-decoration: none; margin-top: 0.5rem;">
-                            <i class="fas fa-home"></i> Get Full Affordability Calculation
+                        <a href="mortgage-affordability.html" id="mortgageAffordabilityLink" class="calculate-btn" style="display: inline-block; text-decoration: none; margin-top: 0.5rem;">
+                            <i class="fas fa-home"></i> Explore mortgage affordability
                         </a>
                     </div>
                 </div>
 
-                <!-- What's Next Section -->
-                <div class="info-box" id="whatsNextSection" style="display: none; margin-top: 2rem; background: var(--bg-light);">
-                    <div>
-                        <h3 style="margin: 0 0 0.5rem 0;">What's Next?</h3>
-                        <p style="margin-bottom: 1rem;">Now that you know your take-home pay, you might want to:</p>
-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
-                            <a href="#" id="budgetPlannerLink" class="calculate-btn" style="text-align: center; text-decoration: none; background: var(--primary-light);">
-                                <i class="fas fa-calculator"></i> Plan Your Budget
-                            </a>
-                            <a href="mortgage-calculator.html" class="calculate-btn" style="text-align: center; text-decoration: none; background: var(--primary-light);">
-                                <i class="fas fa-home"></i> Calculate Mortgage
-                            </a>
-                        </div>
+                <div id="whatsNextSection">
+                    <div class="pay-links">
+                        <a href="budget-planner.html" id="budgetPlannerLink">Plan your monthly budget</a>
+                        <a href="mortgage-calculator.html">Estimate mortgage repayments</a>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="calculator-card">
-            <div class="info-box">
-                <p>
-                    <strong>Latest News:</strong> Rachel Reeves is preparing her Autumn Budget with plans for threshold freezes and property taxes. 
-                    <a href="blog-budget-2025-autumn.html" style="color: var(--primary-color); font-weight: 600;">Read our full analysis of what to expect →</a>
-                </p>
-            </div>
-        </div>
-
-        <!-- Weekly Email Signup -->
-        <div class="calculator-card" style="margin-top: 2rem;">
-            <div class="info-box" style="background: linear-gradient(135deg, rgba(26, 107, 92, 0.1) 0%, rgba(42, 139, 124, 0.1) 100%); text-align: center;">
-                <div>
-                    <h3 style="margin: 0 0 0.5rem 0; color: var(--primary-color);">Stay Updated with Our Weekly Newsletter</h3>
-                    <p style="margin-bottom: 1rem;">Get the latest UK personal finance tips, calculator updates, and money-saving insights delivered to your inbox every week.</p>
-                    <button id="footerEmailSignupBtn" class="calculate-btn" style="cursor: pointer;">
-                        <i class="fas fa-envelope"></i> Sign Up for Free
-                    </button>
+            <!-- Popular Salary Calculators -->
+            <div class="popular-salaries">
+                <h3><i class="fas fa-fire"></i> Common salaries after tax</h3>
+                <p>Choose a salary for a full breakdown.</p>
+                <div class="salary-grid">
+                    <a href="income-tax-calculator/25000" class="salary-link">
+                        <span class="salary-amount">£25,000</span>
+                        <span class="salary-net">£1,793/month</span>
+                    </a>
+                    <a href="income-tax-calculator/30000" class="salary-link">
+                        <span class="salary-amount">£30,000</span>
+                        <span class="salary-net">£2,093/month</span>
+                    </a>
+                    <a href="income-tax-calculator/35000" class="salary-link">
+                        <span class="salary-amount">£35,000</span>
+                        <span class="salary-net">£2,393/month</span>
+                    </a>
+                    <a href="income-tax-calculator/40000" class="salary-link">
+                        <span class="salary-amount">£40,000</span>
+                        <span class="salary-net">£2,693/month</span>
+                    </a>
+                    <a href="income-tax-calculator/45000" class="salary-link">
+                        <span class="salary-amount">£45,000</span>
+                        <span class="salary-net">£2,993/month</span>
+                    </a>
+                    <a href="income-tax-calculator/50000" class="salary-link">
+                        <span class="salary-amount">£50,000</span>
+                        <span class="salary-net">£3,293/month</span>
+                    </a>
+                    <a href="income-tax-calculator/55000" class="salary-link">
+                        <span class="salary-amount">£55,000</span>
+                        <span class="salary-net">£3,538/month</span>
+                    </a>
+                    <a href="income-tax-calculator/60000" class="salary-link">
+                        <span class="salary-amount">£60,000</span>
+                        <span class="salary-net">£3,780/month</span>
+                    </a>
                 </div>
+                <p class="salary-note"><small>Monthly estimates for England, Wales and Northern Ireland in 2026/27, with no pension or loan deductions.</small></p>
             </div>
+
         </div>
-
-        <!-- Related Calculators -->
-        <div class="calculator-card" style="margin-top: 2rem;">
-            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Related Calculators</h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
-                <a href="budget-planner.html" style="text-decoration: none; padding: 1.5rem; background: var(--bg-light); border-radius: 8px; border-left: 4px solid var(--primary-color); transition: transform 0.2s;">
-                    <h3 style="color: var(--primary-color); margin: 0 0 0.5rem 0; font-size: 1.1rem;">Budget Planner</h3>
-                    <p style="margin: 0; color: var(--text-medium); font-size: 0.9rem;">Plan how to spend your take-home pay across different categories</p>
-                </a>
-                <a href="mortgage-affordability.html" style="text-decoration: none; padding: 1.5rem; background: var(--bg-light); border-radius: 8px; border-left: 4px solid var(--primary-color); transition: transform 0.2s;">
-                    <h3 style="color: var(--primary-color); margin: 0 0 0.5rem 0; font-size: 1.1rem;">Mortgage Affordability</h3>
-                    <p style="margin: 0; color: var(--text-medium); font-size: 0.9rem;">See how much you can borrow based on your salary</p>
-                </a>
-                <a href="mortgage-calculator.html" style="text-decoration: none; padding: 1.5rem; background: var(--bg-light); border-radius: 8px; border-left: 4px solid var(--primary-color); transition: transform 0.2s;">
-                    <h3 style="color: var(--primary-color); margin: 0 0 0.5rem 0; font-size: 1.1rem;">Mortgage Calculator</h3>
-                    <p style="margin: 0; color: var(--text-medium); font-size: 0.9rem;">Calculate your monthly mortgage repayments</p>
-                </a>
-            </div>
-        </div>
-
-        <!-- FAQ Section -->
-        <div class="calculator-card" style="margin-top: 2rem;">
-            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Frequently Asked Questions</h2>
-            
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">What is the UK personal allowance for 2024/25?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">The personal allowance for the 2024/25 tax year is £12,570. This is the amount you can earn tax-free before income tax is charged. This allowance is gradually reduced for those earning over £100,000.</p>
-            </div>
-
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">How is National Insurance calculated?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">National Insurance is charged at 8% on earnings between £12,570 and £50,270, and 2% on earnings above £50,270. Our calculator automatically applies these rates based on your salary.</p>
-            </div>
-
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">Do pension contributions reduce my tax?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">Yes, pension contributions are deducted from your gross salary before tax is calculated, effectively reducing your taxable income. This means you save income tax and National Insurance on your pension contributions.</p>
-            </div>
-
-            <div style="border-bottom: 1px solid #e0e0e0; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">What are the UK income tax bands for 2024/25?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">The tax bands are: 0% up to £12,570 (personal allowance), 20% from £12,571 to £50,270 (basic rate), 40% from £50,271 to £125,140 (higher rate), and 45% above £125,140 (additional rate).</p>
-            </div>
-
-            <div style="padding-bottom: 1.5rem;">
-                <h3 style="color: var(--text-dark); font-size: 1.1rem; margin-bottom: 0.5rem;">How accurate is this take-home pay calculator?</h3>
-                <p style="color: var(--text-medium); line-height: 1.6;">Our calculator uses official HMRC tax rates and National Insurance rates for 2024/25 and 2025/26. Results are estimates and actual take-home pay may vary slightly based on your specific tax code and circumstances.</p>
-            </div>
-        </div>
-<footer>
+        <section id="payAssumptions" class="calculator-card pay-guide" style="scroll-margin-top: 5rem">
+            <h2>How we estimate your pay</h2>
+            <p class="pay-note">We assume one job for a full tax year with the standard Personal Allowance and no other income or benefits. Your tax code, pay dates and payroll rounding can change your payslip.</p>
+            <h3>How much of my salary is taxable?</h3>
+            <p>For 2026/27 the standard allowance is £12,570. You lose £1 of allowance for each £2 of adjusted net income above £100,000. At £125,140 the allowance reaches zero.</p>
+            <h3>Which income tax rates apply?</h3>
+            <p>For England, Wales and Northern Ireland, the first £37,700 of taxable pay after the allowance is taxed at 20%. The next £87,440 is taxed at 40%, then the rate rises to 45%. Scotland has six bands with rates from 19% to 48%.</p>
+            <h3>How do you work out National Insurance and student loans?</h3>
+            <p>We estimate standard employee National Insurance at 8% on earnings between £12,570 and £50,270 and 2% above that. Choose “Reached” if you were already at State Pension age at the start of the year. The calculator does not split a year when you reach that age.</p>
+            <p class="pay-note">Choose one student loan plan. Repayments use 9% above the plan threshold, or 6% for a postgraduate loan. Plan 5 starts in 2026/27. Payroll calculates these deductions and National Insurance each pay period, so bonuses or uneven earnings can change the amounts.</p>
+            <h3>What if I pay into a pension?</h3>
+            <p>Use the pension option only for salary sacrifice. We subtract the amount before working out tax, National Insurance and loan repayments. A percentage applies to salary plus bonus. This estimate does not check pension allowances, minimum wage limits or whether you qualify for childcare vouchers.</p>
+            <h3>Sources</h3>
+            <p>HMRC rates and thresholds for
+                <a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027">2026/27</a>,
+                <a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026">2025/26</a> and
+                <a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2024-to-2025">2024/25</a>.
+                See also <a href="https://www.gov.uk/income-tax-rates">Personal Allowance rules</a>,
+                <a href="https://www.gov.uk/state-pension-age">State Pension age</a> and
+                <a href="https://www.gov.uk/guidance/salary-sacrifice-and-the-effects-on-paye">salary sacrifice</a>.
+            </p>
+        </section>
+        <footer>
             <div class="footer-content">
                 <p class="disclaimer">
                     <i class="fas fa-info-circle"></i> 
-                    <strong>Disclaimer:</strong> Tax year 2024/25 & 2025/26. This calculator is for estimation purposes only. Actual deductions may vary based on your tax code and other circumstances.
+                    <strong>Disclaimer:</strong> This calculator is for estimation purposes only. Actual deductions may vary based on your tax code and other circumstances.
                 </p>
                 <div class="footer-badges">
                     <span class="badge"><i class="fas fa-shield-alt"></i> Privacy-First</span>
@@ -640,7 +567,7 @@
                     <span class="badge"><i class="fas fa-map-marker-alt"></i> Made for UK</span>
                 </div>
                 <p style="margin-top: 1rem; font-size: 0.85rem; opacity: 0.7;">
-                    © 2024 QuidWise. All rights reserved..
+                    © 2026 QuidWise. All rights reserved.
                 </p>
                 <p style="font-size: 0.75rem; opacity: 0.6; line-height: 1.5; margin-top: 0.5rem;">
                     We aim to provide calculators and guides, but can't guarantee perfection. Use this information at your own risk. This is not financial advice—always research for your specific circumstances. While we link to other sites, we're not responsible for their content. Product prices and terms can change after publication, so always verify directly with providers. We can't investigate every company's financial stability, and there's always a risk of business failure.
@@ -649,19 +576,7 @@
         </footer>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261229"></script>
     <script src="navigation.js"></script>
-    <script>
-        // Add event listener for footer email signup button
-        document.addEventListener('DOMContentLoaded', function() {
-            const footerSignupBtn = document.getElementById('footerEmailSignupBtn');
-            if (footerSignupBtn) {
-                footerSignupBtn.addEventListener('click', function() {
-                    // Trigger the same modal as the nav button
-                    document.getElementById('emailSignupBtn').click();
-                });
-            }
-        });
-    </script>
 </body>
 </html>
