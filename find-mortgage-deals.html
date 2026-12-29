@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-W8KXMNYDCS"></script>
@@ -9,13 +9,56 @@
       gtag('js', new Date());
       gtag('config', 'G-W8KXMNYDCS');
     </script>
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Find the best mortgage deals in the UK. Compare rates from top lenders with personalized monthly payment calculations.">
+    <meta name="description" content="Compare two repayment mortgages over the same fixed period. See monthly payments, interest, upfront fees and how much you would still owe.">
     
-    <title>Mortgage Rate Comparison | QuidWise</title>
+    <title>Mortgage Comparison Calculator | UK Rates &amp; Fees | QuidWise</title>
+    <link rel="canonical" href="https://www.quidwise.co.uk/find-mortgage-deals.html">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .offers { max-width: 1140px; margin: 0 auto; padding: clamp(1rem, 3vw, 2rem); }
+        .offers h1 { font-size: clamp(1.7rem, 4vw, 2.25rem); line-height: 1.15; color: var(--primary-dark); }
+        .offers h2 { font-size: 1.2rem; line-height: 1.35; color: var(--primary-dark); }
+        .offers p { margin-top: .5rem; color: #475651; }
+        .offers a { color: var(--primary-dark); text-underline-offset: .18em; }
+        .offers-layout { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 1.25rem; margin: 1.5rem 0; align-items: start; }
+        .offers-panel { padding: clamp(1rem, 2.5vw, 1.6rem); border-radius: 8px; background: white; border: 1px solid var(--border-color); min-width: 0; }
+        .offers fieldset { border: 0; min-width: 0; margin-bottom: 1.25rem; }
+        .offers legend { font-size: 1.1rem; font-weight: bold; color: var(--primary-dark); margin-bottom: .55rem; }
+        .offers label { display: block; font-size: .92rem; font-weight: bold; }
+        .offers-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; align-items: end; }
+        .offers input[type="number"] { font-size: 1rem; margin-top: .25rem; padding: .65rem; min-height: 44px; }
+        .offers input:focus, .offers button:focus-visible, .offers [tabindex]:focus-visible { outline: 3px solid var(--primary-color); outline-offset: 3px; }
+        #loan { margin-bottom: .75rem; }
+        .offers .offers-note { font-size: .9rem; }
+        .offers-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+        .offers-actions .calculate-btn { width: auto; flex: 1 1 auto; padding: .75rem 1rem; }
+        .offers-actions button[type="reset"] { min-height: 44px; cursor: pointer; background: transparent; border: 0; color: var(--primary-dark); font: inherit; text-decoration: underline; text-underline-offset: .18em; }
+        #comparison { scroll-margin-top: 6rem; }
+        #comparison h2 { font-size: 1rem; color: #475651; }
+        #headline { font-size: clamp(1.5rem, 3.3vw, 2rem); font-weight: bold; line-height: 1.2; color: var(--primary-dark); }
+        .offers-scroll { overflow-x: auto; margin: 1rem 0; }
+        .offers table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .95rem; }
+        .offers td, .offers th { text-align: right; padding: .72rem .45rem; border-bottom: 1px solid #e0e7e5; }
+        .offers th:first-child { text-align: left; }
+        .offers th[scope="row"] { font-weight: normal; }
+        .offers thead { color: var(--primary-dark); background: #f2f6f5; }
+        .offers tfoot { color: var(--primary-dark); background: #e4f5ec; }
+        .offers tfoot th[scope="row"], .offers tfoot td { font-weight: bold; }
+        .offers-details { max-width: 78ch; }
+        @media (max-width: 880px) {
+            .offers-layout { grid-template-columns: minmax(0, 1fr); }
+        }
+        @media (max-width: 460px) {
+            .offers table { font-size: .84rem; }
+            .offers td, .offers th { padding: .62rem .22rem; }
+            .offers-pair { gap: .6rem; }
+            .offers label { font-size: .84rem; }
+            .offers-panel { padding: .85rem; }
+        }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
@@ -57,7 +100,7 @@
                         <li><a href="mortgage-calculator.html">Mortgage Calculator</a></li>
                         <li><a href="mortgage-affordability.html">Mortgage Affordability</a></li>
                         <li><a href="stamp-duty-calculator.html">Stamp Duty Calculator</a></li>
-                        <li><a href="find-mortgage-deals.html">Mortgage Rate Comparison</a></li>
+                        <li><a href="find-mortgage-deals.html" aria-current="page">Mortgage Rate Comparison</a></li>
                         <li><a href="mortgage-overpayment.html">Mortgage Overpayment Calculator</a></li>
                         <li><a href="buy-or-rent.html">Buy vs Rent Estimate</a></li>
                     </ul>
@@ -70,116 +113,102 @@
         </div>
     </nav>
 
-    <div class="mortgage-finder-container">
-        <!-- LEFT SIDEBAR: Search Criteria -->
-        <aside class="search-sidebar">
-            <h2><i class="fas fa-search"></i> What are you looking for?</h2>
-            
-            <form id="mortgageSearchForm">
-                <div class="input-group">
-                    <label for="propertyValue"><i class="fas fa-home"></i> Property Value</label>
-                    <div class="input-with-symbol">
-                        <span class="currency-symbol">£</span>
-                        <input type="number" id="propertyValue" value="280000" min="10000" step="1000" required>
+    <main class="offers">
+        <h1>Compare two repayment mortgages</h1>
+        <p>Does a lower rate make up for a higher fee? Replace the example figures with two quotes for the same fixed period.</p>
+
+        <div class="offers-layout">
+            <form class="offers-panel" id="offers-form">
+                <fieldset>
+                    <legend>Your mortgage</legend>
+                    <label for="loan">Amount to borrow (£)</label>
+                    <input type="number" inputmode="decimal" id="loan" value="200000" min="1" max="100000000" step="0.01" required>
+                    <div class="offers-pair">
+                        <label>Term (years)
+                            <input type="number" inputmode="numeric" id="years" value="25" min="1" max="50" required>
+                        </label>
+                        <label>Fixed period (months)
+                            <input type="number" inputmode="numeric" id="months" value="24" min="1" max="600" required aria-describedby="period-hint">
+                        </label>
                     </div>
-                </div>
-                
-                <div class="input-group">
-                    <label for="depositAmount"><i class="fas fa-piggy-bank"></i> Deposit Amount</label>
-                    <div class="input-with-symbol">
-                        <span class="currency-symbol">£</span>
-                        <input type="number" id="depositAmount" value="80000" min="0" step="1000" required>
+                    <p class="offers-note" id="period-hint">For a two-year fix enter 24 months. For five years enter 60.</p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Offer A</legend>
+                    <div class="offers-pair">
+                        <label>Annual rate (%)
+                            <input type="number" inputmode="decimal" id="rate-a" min="0" max="100" step="0.0001" value="4.00" required>
+                        </label>
+                        <label>Upfront fees (£)
+                            <input type="number" inputmode="decimal" id="fee-a" min="0" max="10000000" step="0.01" value="999" required>
+                        </label>
                     </div>
-                </div>
-                
-                <div class="input-group">
-                    <label for="mortgageAmount"><i class="fas fa-pound-sign"></i> Mortgage Amount</label>
-                    <div class="input-with-symbol">
-                        <span class="currency-symbol">£</span>
-                        <input type="number" id="mortgageAmount" value="200000" readonly style="background: #f5f5f5;">
+                </fieldset>
+                <fieldset>
+                    <legend>Offer B</legend>
+                    <div class="offers-pair">
+                        <label>Annual rate (%)
+                            <input type="number" inputmode="decimal" id="rate-b" min="0" max="100" step="0.0001" value="4.20" required>
+                        </label>
+                        <label>Upfront fees (£)
+                            <input type="number" inputmode="decimal" id="fee-b" min="0" max="10000000" step="0.01" value="0" required>
+                        </label>
                     </div>
-                    <small style="color: var(--text-medium); display: block; margin-top: 0.25rem;">
-                        LTV: <strong id="ltvDisplay">71%</strong>
-                    </small>
+                </fieldset>
+                <div class="offers-actions">
+                    <button type="submit" class="calculate-btn">Compare offers</button>
+                    <button type="reset">Reset example</button>
                 </div>
-                
-                <div class="input-group">
-                    <label for="term"><i class="fas fa-calendar-alt"></i> Mortgage Term (years)</label>
-                    <input type="number" id="term" value="25" min="5" max="40" class="select-input" required>
-                </div>
-                
-                <div class="input-group">
-                    <label for="repaymentMethod"><i class="fas fa-exchange-alt"></i> Repayment Method</label>
-                    <select id="repaymentMethod" class="select-input">
-                        <option value="repayment" selected>Repayment</option>
-                        <option value="interest-only">Interest Only</option>
-                    </select>
-                </div>
-                
-                <button type="submit" class="calculate-btn">
-                    <i class="fas fa-search"></i> Find Deals
-                </button>
+                <noscript><p>Turn on JavaScript to calculate the costs in your browser.</p></noscript>
             </form>
 
-            <div class="info-box" style="margin-top: 1.5rem; font-size: 0.85rem;">
-                <i class="fas fa-info-circle"></i>
-                <p><strong>Last updated:</strong> 25 November 2025<br>
-                Bank of England base rate: 4.75%</p>
-            </div>
-        </aside>
-        
-        <!-- RIGHT MAIN AREA: Results -->
-        <main class="results-main">
-            <div class="results-header">
-                <h1><i class="fas fa-star"></i> Best Mortgage Deals</h1>
-                <p>Sorted by monthly payment (lowest first) • Showing deals for your criteria</p>
-            </div>
-
-            <div id="dealsContainer">
-                <!-- Deals will be dynamically inserted here -->
-            </div>
-
-            <!-- Information Section -->
-            <div class="info-section" style="margin-top: 2rem;">
-                <h2><i class="fas fa-lightbulb"></i> Understanding These Deals</h2>
-                <div class="tips-grid">
-                    <div class="tip-card">
-                        <i class="fas fa-percentage"></i>
-                        <h3>Initial Rate</h3>
-                        <p>The interest rate for the fixed period (e.g., 2 or 5 years). After this, you'll move to the lender's Standard Variable Rate (SVR).</p>
-                    </div>
-                    <div class="tip-card">
-                        <i class="fas fa-file-invoice-dollar"></i>
-                        <h3>Product Fee</h3>
-                        <p>Upfront fee charged by the lender. Can often be added to the mortgage but you'll pay interest on it.</p>
-                    </div>
-                    <div class="tip-card">
-                        <i class="fas fa-calculator"></i>
-                        <h3>APRC</h3>
-                        <p>Annual Percentage Rate of Charge - includes the rate plus fees, giving you the true cost over the deal period.</p>
-                    </div>
+            <section class="offers-panel" id="comparison" tabindex="-1" aria-labelledby="comparison-title">
+                <h2 id="comparison-title">Cost over the fixed period</h2>
+                <div aria-live="polite" aria-atomic="true">
+                    <p id="headline"></p>
+                    <p id="explanation"></p>
                 </div>
-            </div>
-        </main>
-    </div>
-<footer style="max-width: 1400px; margin: 2rem auto; padding: 0 2rem;">
+                <div id="breakdown" hidden>
+                    <div class="offers-scroll" tabindex="0" role="region" aria-label="Mortgage comparison table">
+                        <table aria-labelledby="comparison-title">
+                            <thead>
+                                <tr><th scope="col">Breakdown</th><th scope="col">Offer A</th><th scope="col">Offer B</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Monthly payment</th><td id="monthly-a"></td><td id="monthly-b"></td></tr>
+                                <tr><th scope="row">Capital repaid</th><td id="capital-a"></td><td id="capital-b"></td></tr>
+                                <tr><th scope="row">Balance at end</th><td id="balance-a"></td><td id="balance-b"></td></tr>
+                                <tr><th scope="row">Interest paid</th><td id="interest-a"></td><td id="interest-b"></td></tr>
+                                <tr><th scope="row">Upfront fees</th><td id="fee-total-a"></td><td id="fee-total-b"></td></tr>
+                            </tbody>
+                            <tfoot>
+                                <tr><th scope="row">Interest + fees</th><td id="cost-a"></td><td id="cost-b"></td></tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                    <p class="offers-note">Each payment covers interest and reduces what you owe. Only interest and upfront fees count towards the cost of borrowing.</p>
+                </div>
+            </section>
+        </div>
+
+        <section class="offers-details">
+            <h2>How the comparison works</h2>
+            <p>Both offers use the same loan amount and mortgage term. Enter each fixed annual interest rate and all fees you would pay upfront. The example rates are illustrative. QuidWise does not search live lender offers.</p>
+            <p>We divide the annual rate by 12 and calculate equal monthly payments over the full term. We compare only the fixed period, before either rate changes. We round the displayed amounts to the nearest penny. Lenders may use daily interest or a different first payment.</p>
+            <p>This estimate excludes fees added to the loan, cashback, early repayment charges, overpayments and costs after the fix ends. Check these in your mortgage illustration before deciding.</p>
+            <p>For an interest-only loan, use the <a href="mortgage-calculator.html">mortgage payment calculator</a>. To explore extra payments, try the <a href="mortgage-overpayment.html">overpayment calculator</a>.</p>
+        </section>
+    </main>
+
+    <footer style="padding: 1rem 1.5rem 2rem">
         <div class="footer-content">
-            <p class="disclaimer">
-                <i class="fas fa-info-circle"></i>
-                <strong>Disclaimer:</strong> Rates shown are indicative and subject to change. Actual rates depend on your circumstances, credit score, and lender criteria. 
-                Your home may be repossessed if you do not keep up repayments on your mortgage. Always seek professional mortgage advice.
-            </p>
-            <p style="margin-top: 1rem; font-size: 0.85rem; opacity: 0.7;">
-                © 2024 QuidWise. All rights reserved..
-            </p>
-            <p style="font-size: 0.75rem; opacity: 0.6; line-height: 1.5; margin-top: 0.5rem;">
-                We aim to provide calculators and guides, but can't guarantee perfection. Use this information at your own risk. This is not financial advice—always research for your specific circumstances. While we link to other sites, we're not responsible for their content. Product prices and terms can change after publication, so always verify directly with providers. We can't investigate every company's financial stability, and there's always a risk of business failure.
-            </p>
+            <p class="disclaimer">This calculator provides estimates only and does not give financial advice. Your home may be repossessed if you do not keep up repayments on your mortgage.</p>
+            <p class="disclaimer">© QuidWise. All rights reserved.</p>
         </div>
     </footer>
 
     <script src="navigation.js"></script>
-    <script src="find-mortgage-deals.js"></script>
+    <script src="compare-offers.js"></script>
 </body>
 </html>
-

@@ -4,7 +4,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.quidwise.co.uk/</loc>
-    <lastmod>2025-11-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
   <!-- Calculators - High Priority -->
   <url>
     <loc>https://www.quidwise.co.uk/income-tax-calculator.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -33,7 +33,7 @@
 
   <url>
     <loc>https://www.quidwise.co.uk/mortgage-affordability.html</loc>
-    <lastmod>2025-11-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -62,7 +62,7 @@
   <!-- Allowable Expenses Guide -->
   <url>
     <loc>https://www.quidwise.co.uk/expenses.html</loc>
-    <lastmod>2026-02-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -132,7 +132,7 @@
   <!-- Comparison Pages -->
   <url>
     <loc>https://www.quidwise.co.uk/find-mortgage-deals.html</loc>
-    <lastmod>2025-11-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -168,1719 +168,1707 @@
 
   <!-- Pre-filled Income Tax Calculator Pages -->
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/20000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/20000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/20250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/20250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/20500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/20500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/20750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/20750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/21000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/21000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/21250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/21250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/21500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/21500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/21750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/21750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/22000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/22000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/22250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/22250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/22500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/22500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/22750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/22750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/23000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/23000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/23250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/23250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/23500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/23500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/23750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/23750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/24000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/24000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/24250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/24250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/24500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/24500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/24750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/24750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/25000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/25000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/25250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/25250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/25500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/25500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/25750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/25750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/26000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/26000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/26250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/26250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/26500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/26500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/26750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/26750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/27000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/27000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/27250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/27250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/27500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/27500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/27750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/27750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/28000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/28000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/28250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/28250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/28500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/28500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/28750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/28750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/29000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/29000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/29250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/29250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/29500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/29500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/29750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/29750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/30000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/30000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/30250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/30250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/30500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/30500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/30750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/30750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/31000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/31000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/31250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/31250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/31500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/31500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/31750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/31750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/32000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/32000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/32250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/32250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/32500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/32500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/32750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/32750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/33000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/33000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/33250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/33250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/33500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/33500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/33750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/33750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/34000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/34000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/34250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/34250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/34500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/34500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/34750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/34750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/35000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/35000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/35250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/35250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/35500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/35500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/35750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/35750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/36000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/36000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/36250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/36250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/36500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/36500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/36750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/36750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/37000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/37000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/37250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/37250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/37500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/37500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/37750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/37750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/38000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/38000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/38250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/38250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/38500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/38500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/38750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/38750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/39000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/39000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/39250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/39250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/39500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/39500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/39750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/39750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/40000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/40000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/40250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/40250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/40500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/40500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/40750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/40750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/41000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/41000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/41250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/41250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/41500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/41500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/41750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/41750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/42000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/42000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/42250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/42250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/42500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/42500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/42750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/42750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/43000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/43000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/43250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/43250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/43500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/43500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/43750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/43750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/44000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/44000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/44250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/44250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/44500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/44500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/44750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/44750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/45000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/45000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/45250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/45250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/45500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/45500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/45750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/45750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/46000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/46000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/46250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/46250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/46500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/46500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/46750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/46750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/47000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/47000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/47250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/47250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/47500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/47500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/47750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/47750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/48000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/48000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/48250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/48250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/48500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/48500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/48750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/48750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/49000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/49000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/49250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/49250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/49500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/49500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/49750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/49750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/50000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/50000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/50250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/50250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/50500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/50500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/50750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/50750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/51000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/51000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/51250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/51250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/51500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/51500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/51750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/51750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/52000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/52000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/52250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/52250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/52500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/52500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/52750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/52750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/53000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/53000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/53250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/53250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/53500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/53500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/53750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/53750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/54000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/54000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/54250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/54250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/54500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/54500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/54750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/54750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/55000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/55000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/55250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/55250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/55500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/55500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/55750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/55750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/56000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/56000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/56250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/56250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/56500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/56500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/56750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/56750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/57000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/57000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/57250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/57250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/57500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/57500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/57750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/57750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/58000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/58000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/58250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/58250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/58500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/58500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/58750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/58750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/59000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/59000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/59250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/59250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/59500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/59500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/59750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/59750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/60000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/60000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/60250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/60250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/60500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/60500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/60750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/60750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/61000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/61000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/61250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/61250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/61500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/61500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/61750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/61750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/62000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/62000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/62250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/62250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/62500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/62500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/62750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/62750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/63000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/63000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/63250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/63250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/63500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/63500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/63750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/63750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/64000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/64000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/64250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/64250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/64500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/64500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/64750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/64750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/65000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/65000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/65250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/65250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/65500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/65500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/65750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/65750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/66000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/66000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/66250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/66250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/66500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/66500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/66750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/66750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/67000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/67000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/67250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/67250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/67500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/67500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/67750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/67750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/68000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/68000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/68250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/68250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/68500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/68500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/68750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/68750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/69000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/69000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/69250.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/69250</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/69500.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/69500</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/69750.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/69750</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/income-tax-calculator/70000.html</loc>
-    <lastmod>2025-11-24</lastmod>
+    <loc>https://www.quidwise.co.uk/income-tax-calculator/70000</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <!-- Pre-filled Stamp Duty Calculator Pages -->
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/200000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/200000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/205000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/205000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/210000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/210000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/215000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/215000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/220000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/220000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/225000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/225000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/230000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/230000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/235000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/235000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/240000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/240000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/245000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/245000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/250000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/250000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/255000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/255000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/260000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/260000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/265000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/265000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/270000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/270000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/275000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/275000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/280000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/280000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/285000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/285000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/290000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/290000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/295000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/295000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/300000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/300000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/305000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/305000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/310000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/310000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/315000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/315000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/320000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/320000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/325000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/325000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/330000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/330000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/335000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/335000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/340000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/340000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/345000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/345000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/350000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/350000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/355000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/355000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/360000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/360000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/365000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/365000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/370000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/370000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/375000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/375000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/380000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/380000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/385000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/385000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/390000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/390000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/395000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/395000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/400000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/400000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/400000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/410000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/410000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/420000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/420000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/430000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/430000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/440000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/440000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/450000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/450000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/460000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/460000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/470000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/470000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/480000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/480000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/490000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/490000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/500000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/500000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/510000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/510000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/520000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/520000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/530000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/530000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/540000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/540000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/550000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/550000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/560000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/560000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/570000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/570000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/580000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/580000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/590000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/590000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/600000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/600000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/610000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/610000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/620000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/620000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/630000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/630000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/640000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/640000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/650000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/650000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/660000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/660000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/670000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/670000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/680000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/680000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/690000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/690000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/700000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/700000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/725000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/700000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/750000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/725000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/775000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/750000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/800000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/775000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/825000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/800000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/850000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/825000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/875000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/850000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/900000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/875000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/925000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/900000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/950000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/925000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/975000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/950000.html</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/975000.html</loc>
-    <lastmod>2025-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/1000000.html</loc>
+    <loc>https://www.quidwise.co.uk/stamp-duty-calculator/1000000</loc>
     <lastmod>2025-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1931,7 +1919,7 @@
 
   <url>
     <loc>https://www.quidwise.co.uk/blog-self-employed-expenses-2026.html</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

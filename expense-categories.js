@@ -1,7 +1,7 @@
 /**
  * HMRC Expense Categories for UK Self-Employed / Freelancers
  * Maps to SA103 Self Assessment form categories
- * Tax year: 2024/25 and 2025/26
+ * Tax year 2025/26, with 2026/27 mileage comparison
  */
 
 const EXPENSE_CATEGORIES = [
@@ -17,7 +17,7 @@ const EXPENSE_CATEGORIES = [
             { item: "Software subscriptions", detail: "Adobe Creative Cloud, Microsoft 365, project management tools", partialClaim: false },
             { item: "Phone bills", detail: "Business proportion of mobile/landline bills", partialClaim: true },
             { item: "Internet", detail: "Business proportion of broadband", partialClaim: true },
-            { item: "Computer equipment", detail: "Laptops, monitors, keyboards, mice (if used <2 years, otherwise capital allowance)", partialClaim: false },
+            { item: "Computer equipment", detail: "Use the business share. With cash basis accounting, claim equipment as an expense. With traditional accounting, consider capital allowances.", partialClaim: true },
             { item: "Domain names & hosting", detail: "Website hosting, domain registration", partialClaim: false }
         ],
         notClaimableExamples: [
@@ -27,8 +27,8 @@ const EXPENSE_CATEGORIES = [
         ],
         tips: [
             "Keep a log of business vs personal phone usage to justify your split to HMRC.",
-            "If you buy a laptop for \u00a3800 and use it 70% for business, you can claim \u00a3560.",
-            "Software subscriptions are allowable expenses, not capital allowances \u2014 claim them in the year you pay."
+            "A laptop costing £800 with 70% business use has a business share of £560.",
+            "You can generally deduct the business cost of regularly renewed software licences."
         ]
     },
     {
@@ -38,13 +38,13 @@ const EXPENSE_CATEGORIES = [
         icon: "fa-car",
         description: "Getting to clients, business meetings, and work-related travel.",
         claimableExamples: [
-            { item: "Mileage (simplified)", detail: "45p/mile for first 10,000 miles, 25p/mile after", partialClaim: false },
+            { item: "Mileage (simplified)", detail: "For eligible cars and vans in 2025/26, use 45p per business mile for the first 10,000 miles, then 25p per mile.", partialClaim: false },
             { item: "Public transport", detail: "Train, bus, tube fares for business travel", partialClaim: false },
             { item: "Parking", detail: "Business-related parking charges", partialClaim: false },
             { item: "Congestion charges & tolls", detail: "For business journeys only", partialClaim: false },
             { item: "Hotels & overnight stays", detail: "When travelling for business away from home", partialClaim: false },
-            { item: "Flights", detail: "For business trips (economy class is safest)", partialClaim: false },
-            { item: "Vehicle insurance", detail: "Business proportion if using own vehicle", partialClaim: true },
+            { item: "Flights", detail: "Business journeys", partialClaim: false },
+            { item: "Vehicle insurance", detail: "Business share under the actual costs method only", partialClaim: true },
             { item: "Fuel", detail: "Business proportion (alternative to mileage rate)", partialClaim: true }
         ],
         notClaimableExamples: [
@@ -54,18 +54,18 @@ const EXPENSE_CATEGORIES = [
             { item: "Mileage AND actual costs", detail: "You must choose one method per vehicle \u2014 you can\u2019t claim both" }
         ],
         tips: [
-            "If you work from home and travel to a client\u2019s office, that IS claimable \u2014 it\u2019s not commuting.",
+            "Exclude ordinary commuting. Check whether a regular client site is effectively your normal place of work.",
             "Use a mileage tracking app to log business miles as you drive. HMRC can ask for evidence.",
-            "The 45p/mile rate covers fuel, insurance, MOT, servicing, and depreciation \u2014 you can\u2019t claim these separately if using mileage.",
+            "The mileage rate covers vehicle running costs such as fuel, insurance and servicing. Do not also claim those costs.",
             "Keep receipts for parking and tolls even if you use the mileage method \u2014 these are claimed separately."
         ],
         simplifiedExpenseOption: {
-            description: "Use HMRC\u2019s flat rate mileage instead of tracking actual vehicle costs",
+            description: "Once you use mileage for a vehicle, keep using it for that vehicle while it is in business use. Check eligibility if you have already claimed its purchase cost or capital allowances.",
             rates: [
-                { condition: "Cars & goods vehicles: first 10,000 miles", amount: "45p per mile" },
+                { condition: "First 10,000 car or van miles in 2025/26", amount: "45p per mile" },
+                { condition: "First 10,000 car or van miles in 2026/27", amount: "55p per mile" },
                 { condition: "Cars & goods vehicles: above 10,000 miles", amount: "25p per mile" },
-                { condition: "Motorcycles", amount: "24p per mile" },
-                { condition: "Bicycles", amount: "20p per mile" }
+                { condition: "Motorcycles", amount: "24p per mile" }
             ]
         }
     },
@@ -76,7 +76,7 @@ const EXPENSE_CATEGORIES = [
         icon: "fa-house-laptop",
         description: "Costs of using your home as your workplace.",
         claimableExamples: [
-            { item: "Flat rate allowance", detail: "\u00a36/week (\u00a326/month) if you work from home 25+ hours/month \u2014 no receipts needed", partialClaim: false },
+            { item: "Monthly flat rate", detail: "£10, £18 or £26 depending on business hours worked from home. At least 25 hours a month are required.", partialClaim: false },
             { item: "Electricity", detail: "Business proportion based on room usage and hours", partialClaim: true },
             { item: "Gas/heating", detail: "Business proportion", partialClaim: true },
             { item: "Council tax", detail: "Business proportion", partialClaim: true },
@@ -91,9 +91,9 @@ const EXPENSE_CATEGORIES = [
             { item: "Furniture for personal rooms", detail: "Only office furniture for a dedicated work space" }
         ],
         tips: [
-            "The flat rate (\u00a36/week) is simpler but usually less than actual costs. Calculate both and pick the higher one.",
-            "To calculate your proportion: divide the area of your office by total home area, then multiply by hours used for work vs total hours.",
-            "You can use the flat rate AND claim broadband/phone separately \u2014 the flat rate only covers utilities.",
+            "Compare the monthly flat rate with a reasonable business share of actual household costs.",
+            "For shared bills, use a reasonable split based on the rooms used and time spent working at home.",
+            "The flat rate excludes phone and broadband. Claim the business share of those bills separately.",
             "Be careful claiming too much \u2014 if HMRC considers a room exclusively for business, it could affect Capital Gains Tax relief when you sell your home."
         ],
         simplifiedExpenseOption: {
@@ -112,8 +112,8 @@ const EXPENSE_CATEGORIES = [
         icon: "fa-scale-balanced",
         description: "Accountants, lawyers, insurance, and professional memberships.",
         claimableExamples: [
-            { item: "Accountant fees", detail: "For preparing accounts and tax returns", partialClaim: false },
-            { item: "Legal fees", detail: "For business-related legal advice or contracts", partialClaim: false },
+            { item: "Accountant fees", detail: "Preparing business accounts. Exclude the fee for preparing or submitting your personal Self Assessment return.", partialClaim: true },
+            { item: "Legal fees", detail: "Business contracts and routine legal advice. Separate rules apply to purchases of property or machinery.", partialClaim: false },
             { item: "Professional indemnity insurance", detail: "Required by many freelance professions", partialClaim: false },
             { item: "Public liability insurance", detail: "If required for your work", partialClaim: false },
             { item: "Professional body memberships", detail: "ACCA, RICS, ICE, etc. \u2014 must be relevant to your trade", partialClaim: false },
@@ -128,9 +128,9 @@ const EXPENSE_CATEGORIES = [
             { item: "Life insurance", detail: "This is personal, not business" }
         ],
         tips: [
-            "Your accountant\u2019s fee for preparing your Self Assessment is always allowable \u2014 even if you\u2019re not a limited company.",
+            "Ask your accountant to separate business accounting fees from personal tax return work.",
             "If you use a personal bank account for business, only the business-related charges are claimable.",
-            "Professional subscriptions must be on HMRC\u2019s approved list for your profession."
+            "Check that any professional membership relates to your trade."
         ]
     },
     {
@@ -155,7 +155,7 @@ const EXPENSE_CATEGORIES = [
         ],
         tips: [
             "Client entertaining is the big trap \u2014 HMRC almost never allows it. Don\u2019t claim those client lunches.",
-            "Branded gifts under \u00a350 per person per year containing a conspicuous ad for your business may be allowable.",
+            "For branded promotional items you do not sell, check the £50 limit per recipient per tax year. Food, drink and tobacco do not qualify.",
             "Website costs are fully claimable \u2014 hosting, domain, design, content creation."
         ]
     },
@@ -167,7 +167,7 @@ const EXPENSE_CATEGORIES = [
         description: "Work-specific clothing and protective gear.",
         claimableExamples: [
             { item: "Protective clothing", detail: "Hi-vis, steel-toe boots, hard hats", partialClaim: false },
-            { item: "Uniforms", detail: "With your business logo or required by profession", partialClaim: false },
+            { item: "Specialist uniforms", detail: "Work uniforms that are not everyday clothing", partialClaim: false },
             { item: "Costumes", detail: "If you\u2019re a performer \u2014 clown outfits, period costumes", partialClaim: false },
             { item: "Laundry of work clothing", detail: "Washing/dry cleaning of uniforms", partialClaim: false }
         ],
@@ -177,8 +177,8 @@ const EXPENSE_CATEGORIES = [
             { item: "Glasses", detail: "Even if needed for screen work \u2014 this is personal" }
         ],
         tips: [
-            "The test is: could you wear it on the street? If yes, it\u2019s probably not claimable.",
-            "A branded polo with your company logo IS claimable. A plain polo is NOT."
+            "A uniform or protective clothing may qualify, even if you also wear ordinary clothes at work.",
+            "A company logo alone does not make an ordinary shirt deductible."
         ]
     },
     {
@@ -259,7 +259,7 @@ const EXPENSE_CATEGORIES = [
         ],
         notClaimableExamples: [
             { item: "Loan capital repayments", detail: "Only the interest portion, not the repayment of the principal" },
-            { item: "Personal loan interest", detail: "Even if you used personal funds for business" }
+            { item: "Interest on personal spending", detail: "Exclude the private share of any mixed borrowing" }
         ],
         tips: [
             "If you use a personal credit card for business, only the interest on business transactions is claimable."

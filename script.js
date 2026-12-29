@@ -1,232 +1,69 @@
-// UK Tax Configuration for 2024/25 and 2025/26
-const TAX_CONFIG = {
+// Annual estimates for an employee with one job and a standard allowance.
+// HMRC rates-and-thresholds-for-employers tables for each year linked in the page.
+// Each boundary is TAXABLE pay after the allowance. The top band begins
+// above £125,140 of taxable pay, even once the entire allowance has tapered.
+const EMPLOYEE_YEARS = {
     '2024/25': {
-        personalAllowance: 12570,
-        personalAllowanceLimit: 100000,
-        taxBands: [
-            { threshold: 12570, rate: 0.20, limit: 50270, name: 'Basic Rate' },
-            { threshold: 50270, rate: 0.40, limit: 125140, name: 'Higher Rate' },
-            { threshold: 125140, rate: 0.45, limit: Infinity, name: 'Additional Rate' }
-        ],
-        ni: {
-            primaryThreshold: 12570,
-            upperEarningsLimit: 50270,
-            class1Rate: 0.08,      // 8% between thresholds
-            class1UpperRate: 0.02  // 2% above upper limit
-        },
-        pensionAnnualAllowance: 60000
+        scottishBands: [2306, 13991],
+        loans: { plan1: 24990, plan2: 27295, plan4: 31395, postgrad: 21000 }
     },
     '2025/26': {
-        personalAllowance: 12570,
-        personalAllowanceLimit: 100000,
-        taxBands: [
-            { threshold: 12570, rate: 0.20, limit: 50270, name: 'Basic Rate' },
-            { threshold: 50270, rate: 0.40, limit: 125140, name: 'Higher Rate' },
-            { threshold: 125140, rate: 0.45, limit: Infinity, name: 'Additional Rate' }
-        ],
-        ni: {
-            primaryThreshold: 12570,
-            upperEarningsLimit: 50270,
-            class1Rate: 0.08,      // 8% between thresholds
-            class1UpperRate: 0.02  // 2% above upper limit
-        },
-        pensionAnnualAllowance: 60000
+        scottishBands: [2827, 14921],
+        loans: { plan1: 26065, plan2: 28470, plan4: 32745, postgrad: 21000 }
+    },
+    '2026/27': {
+        scottishBands: [3967, 16956],
+        loans: { plan1: 26900, plan2: 29385, plan4: 33795, plan5: 25000, postgrad: 21000 }
     }
 };
 
-// Scottish Tax Configuration for 2024/25 and 2025/26
-const SCOTTISH_TAX_CONFIG = {
-    '2024/25': {
-        personalAllowance: 12570,
-        personalAllowanceLimit: 100000,
-        taxBands: [
-            { threshold: 12570, rate: 0.19, limit: 14876, name: 'Starter Rate' },
-            { threshold: 14876, rate: 0.20, limit: 26561, name: 'Basic Rate' },
-            { threshold: 26561, rate: 0.21, limit: 43662, name: 'Intermediate Rate' },
-            { threshold: 43662, rate: 0.42, limit: 75000, name: 'Higher Rate' },
-            { threshold: 75000, rate: 0.45, limit: 125140, name: 'Advanced Rate' },
-            { threshold: 125140, rate: 0.48, limit: Infinity, name: 'Top Rate' }
-        ],
-        ni: {
-            primaryThreshold: 12570,
-            upperEarningsLimit: 50270,
-            class1Rate: 0.08,
-            class1UpperRate: 0.02
-        },
-        pensionAnnualAllowance: 60000
-    },
-    '2025/26': {
-        personalAllowance: 12570,
-        personalAllowanceLimit: 100000,
-        taxBands: [
-            { threshold: 12570, rate: 0.19, limit: 15397, name: 'Starter Rate' },
-            { threshold: 15397, rate: 0.20, limit: 27491, name: 'Basic Rate' },
-            { threshold: 27491, rate: 0.21, limit: 43662, name: 'Intermediate Rate' },
-            { threshold: 43662, rate: 0.42, limit: 75000, name: 'Higher Rate' },
-            { threshold: 75000, rate: 0.45, limit: 125140, name: 'Advanced Rate' },
-            { threshold: 125140, rate: 0.48, limit: Infinity, name: 'Top Rate' }
-        ],
-        ni: {
-            primaryThreshold: 12570,
-            upperEarningsLimit: 50270,
-            class1Rate: 0.08,
-            class1UpperRate: 0.02
-        },
-        pensionAnnualAllowance: 60000
-    }
-};
+const money = new Intl.NumberFormat('en-GB', {
+    style: 'currency', currency: 'GBP', maximumFractionDigits: 0, minimumFractionDigits: 0
+});
 
-// Student Loan Configuration
-const STUDENT_LOAN_CONFIG = {
-    plan1: {
-        threshold: 22015,
-        rate: 0.09,
-        name: 'Plan 1',
-        description: 'Threshold: £22,015/year | Rate: 9%'
-    },
-    plan2: {
-        threshold: 27295,
-        rate: 0.09,
-        name: 'Plan 2',
-        description: 'Threshold: £27,295/year | Rate: 9%'
-    },
-    plan4: {
-        threshold: 25000,
-        rate: 0.09,
-        name: 'Plan 4',
-        description: 'Threshold: £25,000/year | Rate: 9%'
-    },
-    plan5: {
-        threshold: 25000,
-        rate: 0.09,
-        name: 'Plan 5',
-        description: 'Threshold: £25,000/year | Rate: 9%'
-    },
-    postgrad: {
-        threshold: 21000,
-        rate: 0.06,
-        name: 'Postgraduate',
-        description: 'Threshold: £21,000/year | Rate: 6%'
-    }
-};
-
-// Format currency
 function formatCurrency(amount) {
-    return new Intl.NumberFormat('en-GB', {
-        style: 'currency',
-        currency: 'GBP',
-        minimumFractionDigits: 0,
-        maximumFractionDigits: 0
-    }).format(amount);
+    return money.format(amount);
 }
 
-// Calculate personal allowance (tapers for high earners)
-function calculatePersonalAllowance(adjustedGrossSalary, taxYear, isScotland = false) {
-    const config = isScotland ? SCOTTISH_TAX_CONFIG[taxYear] : TAX_CONFIG[taxYear];
-    
-    if (adjustedGrossSalary <= config.personalAllowanceLimit) {
-        return config.personalAllowance;
-    }
-    
-    const excess = adjustedGrossSalary - config.personalAllowanceLimit;
-    const reduction = excess * 0.5; // £1 reduction for every £2 over limit
-    const adjustedAllowance = Math.max(0, config.personalAllowance - reduction);
-    
-    return adjustedAllowance;
+function roundPence(amount) {
+    return Math.round(amount * 100) / 100;
 }
 
-// Calculate income tax
-function calculateIncomeTax(adjustedGrossSalary, taxYear, isScotland = false) {
-    console.log('calculateIncomeTax called with isScotland:', isScotland);
-    const config = isScotland ? SCOTTISH_TAX_CONFIG[taxYear] : TAX_CONFIG[taxYear];
-    console.log('Using config:', isScotland ? 'SCOTTISH' : 'UK', 'Tax bands:', config.taxBands.length);
-    const personalAllowance = calculatePersonalAllowance(adjustedGrossSalary, taxYear, isScotland);
-    
+function calculatePersonalAllowance(income) {
+    return Math.max(0, 12570 - Math.max(0, income - 100000) / 2);
+}
+
+function calculateIncomeTax(income, taxYear, isScotland = false) {
+    const [starter, basic] = EMPLOYEE_YEARS[taxYear].scottishBands;
+    const bands = isScotland
+        ? [[starter, 0.19], [basic, 0.20], [31092, 0.21], [62430, 0.42], [125140, 0.45], [Infinity, 0.48]]
+        : [[37700, 0.20], [125140, 0.40], [Infinity, 0.45]];
+    const taxable = Math.max(0, income - calculatePersonalAllowance(income));
     let tax = 0;
-    
-    if (adjustedGrossSalary <= personalAllowance) {
-        return 0; // All income covered by personal allowance
+    let lower = 0;
+    for (const [upper, rate] of bands) {
+        tax += (Math.min(taxable, upper) - lower) * rate;
+        if (taxable <= upper) break;
+        lower = upper;
     }
-    
-    const taxableIncome = adjustedGrossSalary - personalAllowance;
-    
-    // Apply tax bands from config
-    // Bands are defined by their gross income thresholds (assuming standard PA of £12,570)
-    // We need to convert these to taxable income bands
-    const standardPA = 12570;
-    
-    for (let i = 0; i < config.taxBands.length; i++) {
-        const band = config.taxBands[i];
-        
-        // Convert gross income thresholds to taxable income thresholds
-        // (using standard PA, not the individual's PA)
-        const bandStartTaxable = Math.max(0, band.threshold - standardPA);
-        const bandEndTaxable = band.limit === Infinity ? Infinity : band.limit - standardPA;
-        
-        // Check if any of the taxable income falls in this band
-        if (taxableIncome > bandStartTaxable) {
-            const taxableInBand = Math.min(taxableIncome, bandEndTaxable) - bandStartTaxable;
-            if (taxableInBand > 0) {
-                tax += taxableInBand * band.rate;
-                console.log(`Band ${band.name}: £${taxableInBand.toFixed(2)} @ ${(band.rate * 100)}% = £${(taxableInBand * band.rate).toFixed(2)}`);
-            }
-        }
-        
-        // Stop if we've accounted for all taxable income
-        if (taxableIncome <= bandEndTaxable) {
-            break;
-        }
-    }
-    
-    return Math.round(tax * 100) / 100;
+    return roundPence(tax);
 }
 
-// Calculate National Insurance
-function calculateNationalInsurance(adjustedGrossSalary, taxYear, ageGroup) {
-    // No NI for people at or above State Pension age (66+)
-    if (ageGroup === '66-74' || ageGroup === 'over74') {
-        return 0;
-    }
-    
-    const config = TAX_CONFIG[taxYear].ni;
-    let ni = 0;
-    
-    if (adjustedGrossSalary <= config.primaryThreshold) {
-        return 0;
-    }
-    
-    // Calculate NI between primary threshold and upper earnings limit (8%)
-    if (adjustedGrossSalary > config.primaryThreshold) {
-        const lowerBandIncome = Math.min(
-            adjustedGrossSalary - config.primaryThreshold,
-            config.upperEarningsLimit - config.primaryThreshold
-        );
-        ni += lowerBandIncome * config.class1Rate;
-    }
-    
-    // Calculate NI above upper earnings limit (2%)
-    if (adjustedGrossSalary > config.upperEarningsLimit) {
-        const upperBandIncome = adjustedGrossSalary - config.upperEarningsLimit;
-        ni += upperBandIncome * config.class1UpperRate;
-    }
-    
-    return Math.round(ni * 100) / 100;
+function calculateNationalInsurance(income, taxYear, ageGroup) {
+    // Standard Class 1 rates are identical for all three supported years.
+    if (ageGroup === 'reached') return 0;
+    return roundPence(Math.max(0, Math.min(income, 50270) - 12570) * 0.08
+        + Math.max(0, income - 50270) * 0.02);
 }
 
-// Calculate student loan repayment
-function calculateStudentLoanRepayment(adjustedGrossSalary, studentLoanPlan) {
-    if (studentLoanPlan === 'none') {
-        return 0;
-    }
-    
-    const plan = STUDENT_LOAN_CONFIG[studentLoanPlan];
-    
-    if (adjustedGrossSalary <= plan.threshold) {
-        return 0;
-    }
-    
-    const repayment = (adjustedGrossSalary - plan.threshold) * plan.rate;
-    return Math.round(repayment * 100) / 100;
+function loanRate(plan) {
+    return plan === 'postgrad' ? 0.06 : 0.09;
+}
+
+function calculateStudentLoanRepayment(income, plan, taxYear) {
+    const threshold = EMPLOYEE_YEARS[taxYear].loans[plan];
+    if (threshold === undefined) return 0;
+    return roundPence(Math.max(0, income - threshold) * loanRate(plan));
 }
 
 // Calculate net pay
@@ -247,7 +84,7 @@ function calculateNetPay(formData) {
     } = formData;
     
     // Salary is always annual now, add bonus
-    const annualGrossSalary = salary + bonus;
+    const annualGrossSalary = roundPence(salary + bonus);
     
     // Calculate annual pension contribution
     let annualPensionContribution = 0;
@@ -257,12 +94,7 @@ function calculateNetPay(formData) {
         } else {
             annualPensionContribution = pensionAmount * 12;
         }
-        
-        // Cap at annual allowance
-        const maxAllowance = TAX_CONFIG[taxYear].pensionAnnualAllowance;
-        if (annualPensionContribution > maxAllowance) {
-            annualPensionContribution = maxAllowance;
-        }
+        annualPensionContribution = roundPence(annualPensionContribution);
     }
     
     // Calculate annual childcare vouchers (salary sacrifice)
@@ -272,17 +104,15 @@ function calculateNetPay(formData) {
     }
     
     // Calculate adjusted gross salary (after salary sacrifice: pension + childcare vouchers)
-    const adjustedGrossSalary = annualGrossSalary - annualPensionContribution - annualChildcareVouchers;
+    const adjustedGrossSalary = roundPence(annualGrossSalary - annualPensionContribution - annualChildcareVouchers);
     
     // Calculate deductions
-    console.log('Debug: isScotland =', isScotland, 'taxYear =', taxYear);
     const incomeTax = calculateIncomeTax(adjustedGrossSalary, taxYear, isScotland);
-    console.log('Income Tax calculated:', incomeTax);
     const nationalInsurance = calculateNationalInsurance(adjustedGrossSalary, taxYear, ageGroup);
-    const studentLoanRepayment = calculateStudentLoanRepayment(adjustedGrossSalary, studentLoanPlan);
+    const studentLoanRepayment = calculateStudentLoanRepayment(adjustedGrossSalary, studentLoanPlan, taxYear);
     
     // Calculate net pay
-    const annualNetPay = adjustedGrossSalary - incomeTax - nationalInsurance - studentLoanRepayment;
+    const annualNetPay = roundPence(adjustedGrossSalary - incomeTax - nationalInsurance - studentLoanRepayment);
     
     return {
         annualGross: annualGrossSalary,
@@ -378,175 +208,106 @@ function displayResults(results, isAnnual, hasPension, hasChildcareVouchers, has
     document.getElementById('affordabilityHigh').textContent = formatCurrency(highEstimate);
     mortgageAffordability.style.display = 'block';
     
-    // Set up links with income parameter
-    const mortgageAffordabilityLink = document.getElementById('mortgageAffordabilityLink');
-    const budgetPlannerLink = document.getElementById('budgetPlannerLink');
-    const whatsNextSection = document.getElementById('whatsNextSection');
-    
-    mortgageAffordabilityLink.href = `mortgage-affordability.html?income=${Math.round(annualIncome)}`;
-    budgetPlannerLink.href = `budget-planner.html?income=${Math.round(results.monthlyNet)}`;
-    whatsNextSection.style.display = 'block';
-    
-    // Smooth scroll to results
-    setTimeout(() => {
-        resultsSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }, 100);
+    document.getElementById('whatsNextSection').style.display = 'block';
 }
 
-// Event Listeners
 document.addEventListener('DOMContentLoaded', function() {
-    // Handle URL parameters for pre-filling calculator
-    const urlParams = new URLSearchParams(window.location.search);
-    const salaryParam = urlParams.get('salary') || urlParams.get('amount');
-
-    if (salaryParam) {
-        const salaryInput = document.getElementById('salary');
-        const numericSalary = parseFloat(salaryParam.replace(/[^0-9.]/g, ''));
-
-        if (numericSalary && numericSalary > 0) {
-            salaryInput.value = numericSalary;
-
-            // Auto-calculate if salary is provided
-            setTimeout(() => {
-                form.dispatchEvent(new Event('submit'));
-            }, 500);
-        }
-    }
-
     const form = document.getElementById('salaryForm');
-    const hasPensionCheckbox = document.getElementById('hasPension');
-    const pensionInputs = document.getElementById('pensionInputs');
-    const pensionTypeRadios = document.querySelectorAll('input[name="pensionType"]');
-    const pensionPercentageGroup = document.getElementById('pensionPercentageGroup');
-    const pensionAmountGroup = document.getElementById('pensionAmountGroup');
-    const hasChildcareVouchersCheckbox = document.getElementById('hasChildcareVouchers');
-    const childcareVouchersInputs = document.getElementById('childcareVouchersInputs');
-    const studentLoanSelect = document.getElementById('studentLoanPlan');
-    const studentLoanInfo = document.getElementById('studentLoanInfo');
-    const studentLoanText = document.getElementById('studentLoanText');
-    
-    // Toggle Scotland location and highlight active option
-    const scotlandCheckbox = document.getElementById('isScotland');
-    const englandLabel = document.getElementById('englandLabel');
-    const scotlandLabel = document.getElementById('scotlandLabel');
-    
-    function updateLocationLabels() {
-        if (englandLabel && scotlandLabel) {
-            if (scotlandCheckbox.checked) {
-                englandLabel.classList.remove('active');
-                scotlandLabel.classList.add('active');
-            } else {
-                englandLabel.classList.add('active');
-                scotlandLabel.classList.remove('active');
-            }
-        }
+    // Other pages also load this script but do not contain the calculator.
+    if (!form) return;
+    const salaryInput = document.getElementById('salary');
+    const taxYearSelect = document.getElementById('taxYear');
+    const resultsSection = document.getElementById('results');
+    const formError = document.getElementById('salaryError');
+    const hasPension = document.getElementById('hasPension');
+    const hasChildcare = document.getElementById('hasChildcareVouchers');
+    const studentLoan = document.getElementById('studentLoanPlan');
+    const pensionPercent = document.getElementById('pensionPercentage');
+    const pensionAmount = document.getElementById('pensionAmount');
+    const vouchers = document.getElementById('childcareVouchersAmount');
+    const scotland = document.getElementById('isScotland');
+    const pensionType = () => form.querySelector('input[name="pensionType"]:checked').value;
+
+    function updateOptions() {
+        document.getElementById('englandLabel').classList.toggle('active', !scotland.checked);
+        document.getElementById('scotlandLabel').classList.toggle('active', scotland.checked);
+        document.getElementById('pensionInputs').style.display = hasPension.checked ? 'block' : 'none';
+        document.getElementById('pensionToggleText').textContent = hasPension.checked ? 'Yes' : 'No';
+        const percentage = pensionType() === 'percentage';
+        pensionPercent.disabled = !hasPension.checked || !percentage;
+        pensionAmount.disabled = !hasPension.checked || percentage;
+        pensionPercent.parentElement.style.display = percentage ? 'flex' : 'none';
+        pensionAmount.parentElement.style.display = percentage ? 'none' : 'flex';
+        vouchers.disabled = !hasChildcare.checked;
+        document.getElementById('childcareVouchersInputs').style.display = hasChildcare.checked ? 'block' : 'none';
+        document.getElementById('childcareToggleText').textContent = hasChildcare.checked ? 'Yes' : 'No';
+
+        const thresholds = EMPLOYEE_YEARS[taxYearSelect.value].loans;
+        const plan5 = studentLoan.querySelector('option[value="plan5"]');
+        plan5.disabled = thresholds.plan5 === undefined;
+        if (plan5.disabled && studentLoan.value === 'plan5') studentLoan.value = 'none';
+        const threshold = thresholds[studentLoan.value];
+        document.getElementById('studentLoanInfo').style.display = threshold ? 'block' : 'none';
+        document.getElementById('studentLoanText').textContent = threshold
+            ? `${Math.round(100 * loanRate(studentLoan.value))}% of earnings above ${formatCurrency(threshold)} a year in ${taxYearSelect.value}.`
+            : '';
     }
-    
-    // Set initial state
-    if (scotlandCheckbox) {
-        updateLocationLabels();
-        scotlandCheckbox.addEventListener('change', updateLocationLabels);
-    }
-    
-    // Toggle pension inputs and update label
-    const pensionToggleText = document.getElementById('pensionToggleText');
-    hasPensionCheckbox.addEventListener('change', function() {
-        pensionInputs.style.display = this.checked ? 'block' : 'none';
-        if (pensionToggleText) {
-            pensionToggleText.textContent = this.checked ? 'Yes' : 'No';
-        }
+
+    form.addEventListener('change', updateOptions);
+    form.addEventListener('invalid', function(event) {
+        const group = event.target.closest('details');
+        if (group) group.open = true;
+    }, true);
+    form.addEventListener('input', function() {
+        resultsSection.style.display = 'none';
+        formError.textContent = '';
     });
-    
-    // Toggle childcare vouchers inputs and update label
-    const childcareToggleText = document.getElementById('childcareToggleText');
-    hasChildcareVouchersCheckbox.addEventListener('change', function() {
-        childcareVouchersInputs.style.display = this.checked ? 'block' : 'none';
-        if (childcareToggleText) {
-            childcareToggleText.textContent = this.checked ? 'Yes' : 'No';
-        }
-    });
-    
-    // Toggle pension type (percentage vs amount) - updated for inline layout
-    pensionTypeRadios.forEach(radio => {
-        radio.addEventListener('change', function() {
-            const percentInput = document.querySelector('.input-with-symbol.mini:has(#pensionPercentage)') || 
-                                 document.getElementById('pensionPercentage')?.parentElement;
-            if (this.value === 'percentage') {
-                if (percentInput) percentInput.style.display = 'flex';
-                pensionAmountGroup.style.display = 'none';
-            } else {
-                if (percentInput) percentInput.style.display = 'none';
-                pensionAmountGroup.style.display = 'flex';
-            }
+
+    function showEstimate(auto = false) {
+        const results = calculateNetPay({
+            salary: salaryInput.valueAsNumber,
+            bonus: document.getElementById('bonus').valueAsNumber || 0,
+            isScotland: scotland.checked,
+            taxYear: taxYearSelect.value,
+            ageGroup: document.getElementById('ageGroup').value,
+            hasPension: hasPension.checked,
+            pensionType: pensionType(),
+            pensionPercentage: pensionPercent.valueAsNumber || 0,
+            pensionAmount: pensionAmount.valueAsNumber || 0,
+            hasChildcareVouchers: hasChildcare.checked,
+            childcareVouchersAmount: vouchers.valueAsNumber || 0,
+            studentLoanPlan: studentLoan.value
         });
-    });
-    
-    // Show student loan info when plan is selected
-    studentLoanSelect.addEventListener('change', function() {
-        if (this.value !== 'none') {
-            const plan = STUDENT_LOAN_CONFIG[this.value];
-            studentLoanText.textContent = plan.description;
-            studentLoanInfo.style.display = 'block';
-        } else {
-            studentLoanInfo.style.display = 'none';
-        }
-    });
-    
-    // Handle form submission
-    form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        // Get form values
-        const salary = parseFloat(document.getElementById('salary').value);
-        const bonus = parseFloat(document.getElementById('bonus').value) || 0;
-        const isScotland = document.getElementById('isScotland').checked;
-        const taxYear = document.getElementById('taxYear').value;
-        const ageGroup = document.getElementById('ageGroup').value;
-        const hasPension = hasPensionCheckbox.checked;
-        const pensionType = document.querySelector('input[name="pensionType"]:checked').value;
-        const pensionPercentage = parseFloat(document.getElementById('pensionPercentage').value) || 0;
-        const pensionAmount = parseFloat(document.getElementById('pensionAmount').value) || 0;
-        const hasChildcareVouchers = document.getElementById('hasChildcareVouchers').checked;
-        const childcareVouchersAmount = parseFloat(document.getElementById('childcareVouchersAmount').value) || 0;
-        const studentLoanPlan = studentLoanSelect.value;
-        
-        // Validate inputs
-        if (!salary || salary <= 0) {
-            alert('Please enter a valid salary amount');
+        if (!Number.isFinite(results.annualNet) || results.adjustedGross < 0) {
+            resultsSection.style.display = 'none';
+            formError.textContent = 'Check your figures. Total salary sacrifice cannot exceed your salary and bonus.';
             return;
         }
-        
-        if (hasPension) {
-            if (pensionType === 'percentage' && (pensionPercentage < 0 || pensionPercentage > 100)) {
-                alert('Please enter a pension percentage between 0 and 100');
-                return;
-            }
-            if (pensionType === 'amount' && pensionAmount < 0) {
-                alert('Please enter a valid pension amount');
-                return;
-            }
+        formError.textContent = '';
+        const region = scotland.checked ? 'Scotland' : 'England, Wales and Northern Ireland';
+        document.getElementById('resultBasis').textContent =
+            `${formatCurrency(results.annualGross)} gross · ${region} · ${taxYearSelect.value}`;
+        displayResults(results, false, hasPension.checked, hasChildcare.checked, studentLoan.value !== 'none');
+        if (!auto) {
+            resultsSection.focus({ preventScroll: true });
+            resultsSection.scrollIntoView({ block: 'start' });
         }
-        
-        // Prepare form data
-        const formData = {
-            salary,
-            bonus,
-            isScotland,
-            taxYear,
-            ageGroup,
-            hasPension,
-            pensionType,
-            pensionPercentage,
-            pensionAmount,
-            hasChildcareVouchers,
-            childcareVouchersAmount,
-            studentLoanPlan
-        };
-        
-        // Calculate net pay
-        const results = calculateNetPay(formData);
-        
-        // Display results (show monthly net pay instead of annual)
-        displayResults(results, false, hasPension, hasChildcareVouchers, studentLoanPlan !== 'none');
+    }
+
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        showEstimate();
     });
+
+    const hash = new URLSearchParams(window.location.hash.slice(1));
+    const query = new URLSearchParams(window.location.search);
+    const raw = hash.get('salary') || query.get('salary') || query.get('amount') || '';
+    const salary = raw.trim().replace(/^£/, '').replace(/,/g, '');
+    const prefill = /^\d{1,10}(?:\.\d{1,2})?$/.test(salary) && Number(salary) > 0;
+    if (prefill) {
+        form.reset();
+        salaryInput.value = salary;
+    }
+    updateOptions();
+    if (prefill && form.checkValidity()) showEstimate(true);
 });
